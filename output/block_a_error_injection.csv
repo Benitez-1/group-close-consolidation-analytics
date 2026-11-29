@@ -1,0 +1,6 @@
+error,description,detected,detected_by,trial_balance_alone_detects
+E1,"Unbalanced journal entry (expense line of a supplier invoice +1,000 without its credit)",YES,"C01 (1), C02 (10), C09 (1)",YES
+E2,Intercompany fee booked by the parent but not by the UK subsidiary (Jun-2025),YES,C04 (8),NO
+E3,Cut-off: sales invoice delivered on 3-Jan-2025 posted on 31-Dec-2024,YES,"C05 (1), C06 (1)",NO
+E4,Duplicate supplier invoice posted twice,YES,C07 (1),NO
+E5,Month-end accrual not reversed the following month (Mar-2025),YES,C08 (1),NO

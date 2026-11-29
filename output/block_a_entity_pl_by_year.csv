@@ -1,0 +1,71 @@
+entity,year,ifrs_line,intercompany,amount_eur
+BR01,2024,"Consumos de mercaderías, materias primas y consumibles",False,-97251000.0
+BR01,2024,Gasto por impuesto sobre las ganancias,False,-12700000.0
+BR01,2024,Gastos financieros,False,-27690687.28
+BR01,2024,Gastos por amortización,False,-15782000.0
+BR01,2024,Gastos por retribuciones a los empleados,False,-18378000.0
+BR01,2024,Ingresos financieros,False,3594487.44
+BR01,2024,Otros gastos,False,-1196000.0
+BR01,2024,Otros gastos,True,-1998520.01
+BR01,2024,Otros ingresos,False,2064000.0
+BR01,2024,Variación de existencias PT y en curso,False,-3660000.0
+BR01,2024,Ventas,False,199852000.0
+BR01,2025,"Consumos de mercaderías, materias primas y consumibles",False,-92823000.0
+BR01,2025,Gasto por impuesto sobre las ganancias,False,-12040000.0
+BR01,2025,Gastos financieros,False,-18932972.05
+BR01,2025,Gastos por amortización,False,-21488000.0
+BR01,2025,Gastos por retribuciones a los empleados,False,-18065000.0
+BR01,2025,Ingresos financieros,False,4592742.51
+BR01,2025,Otros gastos,False,-5547999.99
+BR01,2025,Otros gastos,True,-1782670.01
+BR01,2025,Otros ingresos,False,7944000.0
+BR01,2025,Variación de existencias PT y en curso,False,5587000.0
+BR01,2025,Ventas,False,178267000.0
+EU01,2024,"Consumos de mercaderías, materias primas y consumibles",False,-251948000.02
+EU01,2024,Gasto por impuesto sobre las ganancias,False,-26508999.96
+EU01,2024,Gastos financieros,False,-10314999.96
+EU01,2024,Gastos por amortización,False,-51195999.96
+EU01,2024,Gastos por retribuciones a los empleados,False,-121141000.08
+EU01,2024,Ingresos financieros,False,7710000.0
+EU01,2024,Otros gastos,False,-123481000.0
+EU01,2024,Otros ingresos,False,16349000.04
+EU01,2024,Prestación de servicios,True,8318940.01
+EU01,2024,Pérdidas por deterioro de activos no corrientes,False,-4666000.0
+EU01,2024,Variación de existencias PT y en curso,False,-39870999.99
+EU01,2024,Ventas,False,742267000.01
+EU01,2025,"Consumos de mercaderías, materias primas y consumibles",False,-258510999.99
+EU01,2025,Gasto por impuesto sobre las ganancias,False,-35850000.0
+EU01,2025,Gastos financieros,False,-9780999.96
+EU01,2025,Gastos por amortización,False,-57755000.04
+EU01,2025,Gastos por retribuciones a los empleados,False,-118771999.92
+EU01,2025,Ingresos financieros,False,3294000.0
+EU01,2025,Otros gastos,False,-106581000.08
+EU01,2025,Otros ingresos,False,6731000.04
+EU01,2025,Prestación de servicios,True,7523640.0
+EU01,2025,Pérdidas por deterioro de activos no corrientes,False,-1717000.0
+EU01,2025,Variación de existencias PT y en curso,False,-6708000.0
+EU01,2025,Ventas,False,714913000.03
+UK01,2024,"Consumos de mercaderías, materias primas y consumibles",False,-249858000.11
+UK01,2024,Gasto por impuesto sobre las ganancias,False,-25599000.0
+UK01,2024,Gastos financieros,False,-3985232.24
+UK01,2024,Gastos por amortización,False,-48919999.99
+UK01,2024,Gastos por retribuciones a los empleados,False,-142275000.0
+UK01,2024,Ingresos financieros,False,3007530.79
+UK01,2024,Otros gastos,False,-78728000.13
+UK01,2024,Otros gastos,True,-6320420.0
+UK01,2024,Otros ingresos,False,9663000.0
+UK01,2024,Pérdidas por deterioro de activos no corrientes,False,-561000.0
+UK01,2024,Variación de existencias PT y en curso,False,-25069999.99
+UK01,2024,Ventas,False,632041999.99
+UK01,2025,"Consumos de mercaderías, materias primas y consumibles",False,-230865999.87
+UK01,2025,Gasto por impuesto sobre las ganancias,False,-19430000.0
+UK01,2025,Gastos financieros,False,-2370083.57
+UK01,2025,Gastos por amortización,False,-53705000.0
+UK01,2025,Gastos por retribuciones a los empleados,False,-163590999.98
+UK01,2025,Ingresos financieros,False,7260890.54
+UK01,2025,Otros gastos,False,-91162000.05
+UK01,2025,Otros gastos,True,-5740969.97
+UK01,2025,Otros ingresos,False,33291000.0
+UK01,2025,Pérdidas por deterioro de activos no corrientes,False,-645000.0
+UK01,2025,Variación de existencias PT y en curso,False,-825000.0
+UK01,2025,Ventas,False,574096999.99

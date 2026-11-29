@@ -1,0 +1,91 @@
+area,item,period,simulated_keur,published_keur,deviation_pct,tolerance_pct,status,source,note
+Segment P&L – Vidrala Europe,Ventas y prestación de servicios,FY2024,742267.0,742267.0,0.0,0.5,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Otros ingresos,FY2024,16349.0,16349.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Variación de existencias PT y en curso,FY2024,-39871.0,-39871.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Consumos,FY2024,-251948.0,-251948.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Gastos de personal,FY2024,-121141.0,-121141.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Amortización,FY2024,-51196.0,-51196.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Otros gastos,FY2024,-123481.0,-123481.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Ingresos financieros,FY2024,7710.0,7710.0,0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Vidrala Europe,Gastos financieros,FY2024,-10315.0,-10315.0,-0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Vidrala Europe,Impuesto,FY2024,-26509.0,-26509.0,-0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Vidrala Europe,Ventas y prestación de servicios,FY2025,714913.0,714913.0,0.0,0.5,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Otros ingresos,FY2025,6731.0,6731.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Variación de existencias PT y en curso,FY2025,-6708.0,-6708.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Consumos,FY2025,-258511.0,-258511.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Gastos de personal,FY2025,-118772.0,-118772.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Amortización,FY2025,-57755.0,-57755.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Otros gastos,FY2025,-106581.0,-106581.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Vidrala Europe,Ingresos financieros,FY2025,3294.0,3294.0,0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Vidrala Europe,Gastos financieros,FY2025,-9781.0,-9781.0,-0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Vidrala Europe,Impuesto,FY2025,-35850.0,-35850.0,0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – UK & Ireland,Ventas y prestación de servicios,FY2024,632042.0,632042.0,-0.0,0.5,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Otros ingresos,FY2024,9663.0,9663.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Variación de existencias PT y en curso,FY2024,-25070.0,-25070.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Consumos,FY2024,-249858.0,-249858.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Gastos de personal,FY2024,-142275.0,-142275.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Amortización,FY2024,-48920.0,-48920.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Otros gastos,FY2024,-78728.0,-78728.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Ingresos financieros,FY2024,3007.5,2973.0,1.16,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – UK & Ireland,Gastos financieros,FY2024,-3985.2,-3978.0,0.18,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – UK & Ireland,Impuesto,FY2024,-25599.0,-25599.0,-0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – UK & Ireland,Ventas y prestación de servicios,FY2025,574097.0,574097.0,-0.0,0.5,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Otros ingresos,FY2025,33291.0,33291.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Variación de existencias PT y en curso,FY2025,-825.0,-825.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Consumos,FY2025,-230866.0,-230866.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Gastos de personal,FY2025,-163591.0,-163591.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Amortización,FY2025,-53705.0,-53705.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Otros gastos,FY2025,-91162.0,-91162.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – UK & Ireland,Ingresos financieros,FY2025,7260.9,7235.0,0.36,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – UK & Ireland,Gastos financieros,FY2025,-2370.1,-2313.0,2.47,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – UK & Ireland,Impuesto,FY2025,-19430.0,-19430.0,0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Brazil,Ventas y prestación de servicios,FY2024,199852.0,199852.0,0.0,0.5,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Otros ingresos,FY2024,2064.0,2064.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Variación de existencias PT y en curso,FY2024,-3660.0,-3660.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Consumos,FY2024,-97251.0,-97251.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Gastos de personal,FY2024,-18378.0,-18378.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Amortización,FY2024,-15782.0,-15782.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Otros gastos,FY2024,-1196.0,-1196.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Ingresos financieros,FY2024,3594.5,3584.0,0.29,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Brazil,Gastos financieros,FY2024,-27690.7,-27644.0,0.17,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Brazil,Impuesto,FY2024,-12700.0,-12700.0,-0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Brazil,Ventas y prestación de servicios,FY2025,178267.0,178267.0,0.0,0.5,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Otros ingresos,FY2025,7944.0,7944.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Variación de existencias PT y en curso,FY2025,5587.0,5587.0,0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Consumos,FY2025,-92823.0,-92823.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Gastos de personal,FY2025,-18065.0,-18065.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Amortización,FY2025,-21488.0,-21488.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Otros gastos,FY2025,-5548.0,-5548.0,-0.0,2.0,PASS,D25 p217-218 note 4,
+Segment P&L – Brazil,Ingresos financieros,FY2025,4592.7,4572.0,0.45,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Brazil,Gastos financieros,FY2025,-18933.0,-18907.0,0.14,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Segment P&L – Brazil,Impuesto,FY2025,-12040.0,-12040.0,0.0,,CHECK,D25 p217-218 note 4,not in the tolerance table: includes FX remeasurement of intercompany payables
+Group,"Revenue (continuing, excl. Italy)",FY2024,1574161.0,1574161.0,0.0,0.5,PASS,"D25 p195, p218","published 1,591,177 less Italy 17,016"
+Group,"Revenue (continuing, excl. Italy)",FY2025,1467277.0,1467277.0,0.0,0.5,PASS,"D25 p195, p218",
+Working capital,Trade receivables (gross),31/12/2024,345018.3,344965.0,0.02,2.0,PASS,D25 p250 note 12,calibration target (payment-term factor)
+Working capital,Trade payables (incl. accruals),31/12/2024,265628.3,264502.0,0.43,2.0,PASS,D25 p260 note 17,calibration target (payment-term factor)
+Working capital,Inventories (net),31/12/2024,249077.0,249077.0,-0.0,2.0,PASS,D25 p193,calibration target
+Fixed assets,PP&E + right-of-use + intangibles,31/12/2024,1251243.0,1251243.0,0.0,,CHECK,D25 p193,"2024: opening balance set to reach it; 2025: outcome of capex, depreciation and FX"
+FX translation,Goodwill UK & Ireland,31/12/2024,2305.0,2305.0,0.0,,CHECK,D25 p238 note 8,constant amount in local currency translated at the ECB closing rate
+FX translation,Goodwill Brazil,31/12/2024,58749.0,58749.0,0.0,,CHECK,D25 p238 note 8,constant amount in local currency translated at the ECB closing rate
+Working capital,Trade receivables (gross),31/12/2025,306498.7,306588.0,-0.03,2.0,PASS,D25 p250 note 12,calibration target (payment-term factor)
+Working capital,Trade payables (incl. accruals),31/12/2025,243174.8,243785.0,-0.25,2.0,PASS,D25 p260 note 17,calibration target (payment-term factor)
+Working capital,Inventories (net),31/12/2025,247054.0,252454.0,-2.14,,CHECK,D25 p193,not calibrated: outcome of 2025 inventory movements and FX
+Fixed assets,PP&E + right-of-use + intangibles,31/12/2025,1278952.4,1279406.0,-0.04,,CHECK,D25 p193,"2024: opening balance set to reach it; 2025: outcome of capex, depreciation and FX"
+FX translation,Goodwill UK & Ireland,31/12/2025,2190.3,2190.0,0.01,,CHECK,D25 p238 note 8,constant amount in local currency translated at the ECB closing rate
+FX translation,Goodwill Brazil,31/12/2025,58647.7,58982.0,-0.57,,CHECK,D25 p238 note 8,constant amount in local currency translated at the ECB closing rate
+FX translation,Translation differences in OCI,FY2024,-21959.0,-22092.0,-0.6,,CHECK,D25 p196,not calibrated: depends on simulated net assets in GBP/BRL and on ECB rates
+FX translation,Translation differences in OCI,FY2025,-25127.0,-16284.0,54.31,,CHECK,D25 p196,not calibrated: depends on simulated net assets in GBP/BRL and on ECB rates
+EBITDA,"Group EBITDA (APM, excl. restructuring)",FY2024,449380.0,449400.0,-0.0,,CHECK,"D25 p277, p291-293",2024 published 454.0m less Italy 4.6m
+EBITDA by quarter,EBITDA Vidrala Europe,Q1 2024,58997.2,51000.0,15.68,,CHECK,P1Q24/P1Q25 slide 7,not calibrated: costs phased by assumption; chart rounded to EURm
+EBITDA by quarter,EBITDA Vidrala Europe,Q4 2024,48824.4,56600.0,-13.74,,CHECK,D25 p291 Annex I,not calibrated: costs phased by assumption
+EBITDA by quarter,EBITDA UK & Ireland,Q1 2024,34400.7,30000.0,14.67,,CHECK,P1Q24/P1Q25 slide 7,not calibrated: costs phased by assumption; chart rounded to EURm
+EBITDA by quarter,EBITDA UK & Ireland,Q4 2024,36451.5,38600.0,-5.57,,CHECK,D25 p291 Annex I,not calibrated: costs phased by assumption
+EBITDA by quarter,EBITDA Brazil,Q1 2024,22865.8,24000.0,-4.73,,CHECK,P1Q24/P1Q25 slide 7,not calibrated: costs phased by assumption; chart rounded to EURm
+EBITDA by quarter,EBITDA Brazil,Q4 2024,20727.1,21000.0,-1.3,,CHECK,D25 p291 Annex I,not calibrated: costs phased by assumption
+EBITDA,"Group EBITDA (APM, excl. restructuring)",FY2025,441046.0,441046.0,0.0,,CHECK,"D25 p277, p291-293",
+EBITDA by quarter,EBITDA Vidrala Europe,Q1 2025,60764.5,57000.0,6.6,,CHECK,P1Q24/P1Q25 slide 7,not calibrated: costs phased by assumption; chart rounded to EURm
+EBITDA by quarter,EBITDA Vidrala Europe,Q4 2025,49101.7,56000.0,-12.32,,CHECK,D25 p291 Annex I,not calibrated: costs phased by assumption
+EBITDA by quarter,EBITDA UK & Ireland,Q1 2025,32801.6,29000.0,13.11,,CHECK,P1Q24/P1Q25 slide 7,not calibrated: costs phased by assumption; chart rounded to EURm
+EBITDA by quarter,EBITDA UK & Ireland,Q4 2025,32816.6,32900.0,-0.25,,CHECK,D25 p291 Annex I,not calibrated: costs phased by assumption
+EBITDA by quarter,EBITDA Brazil,Q1 2025,19684.5,19000.0,3.6,,CHECK,P1Q24/P1Q25 slide 7,not calibrated: costs phased by assumption; chart rounded to EURm
+EBITDA by quarter,EBITDA Brazil,Q4 2025,21511.3,23200.0,-7.28,,CHECK,D25 p291 Annex I,not calibrated: costs phased by assumption

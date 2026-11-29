@@ -1,0 +1,10 @@
+control,description,exceptions,status
+C01,Every journal entry balances (debits = credits),0,PASS
+C02,Trial balance sums to zero per entity and month,0,PASS
+C03,Consolidated balance sheet balances every month,0,PASS
+C04,Intercompany reconciliation (parent vs subsidiary),0,PASS
+C05,Sales cut-off: posting month = delivery month,0,PASS
+C06,Receivables sub-ledger = general ledger (430),0,PASS
+C07,No duplicate supplier invoices,0,PASS
+C08,Month-end accruals reversed next month,0,PASS
+C09,Translation difference recomputed independently,0,PASS
