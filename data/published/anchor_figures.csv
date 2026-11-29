@@ -1,0 +1,472 @@
+id,use,scope,period,metric,value,unit,source,location,note
+PL-Ventas-2025,B,Group,FY2025,Ventas,1465160,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Ventas-2024,B,Group,FY2024,Ventas,1588267,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Ventas-2023,B,Group,FY2023,Ventas,1427473,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Prestacion_de_servicios-2025,B,Group,FY2025,Prestación de servicios,2117,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Prestacion_de_servicios-2024,B,Group,FY2024,Prestación de servicios,2910,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Prestacion_de_servicios-2023,B,Group,FY2023,Prestación de servicios,721,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Otros_ingresos-2025,B,Group,FY2025,Otros ingresos,47966,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Otros_ingresos-2024,B,Group,FY2024,Otros ingresos,28187,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Otros_ingresos-2023,B,Group,FY2023,Otros ingresos,24080,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Variacion_de_existencias_PT_y_en_curso-2025,B,Group,FY2025,Variación de existencias PT y en curso,-1946,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Variacion_de_existencias_PT_y_en_curso-2024,B,Group,FY2024,Variación de existencias PT y en curso,-65087,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Variacion_de_existencias_PT_y_en_curso-2023,B,Group,FY2023,Variación de existencias PT y en curso,54542,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Consumos_de_mercaderias_materias_primas_y_consumibles-2025,B,Group,FY2025,"Consumos de mercaderías, materias primas y consumibles",-582200,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Consumos_de_mercaderias_materias_primas_y_consumibles-2024,B,Group,FY2024,"Consumos de mercaderías, materias primas y consumibles",-609275,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Consumos_de_mercaderias_materias_primas_y_consumibles-2023,B,Group,FY2023,"Consumos de mercaderías, materias primas y consumibles",-684187,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Gastos_por_retribuciones_a_los_empleados-2025,B,Group,FY2025,Gastos por retribuciones a los empleados,-300428,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gastos_por_retribuciones_a_los_empleados-2024,B,Group,FY2024,Gastos por retribuciones a los empleados,-284673,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gastos_por_retribuciones_a_los_empleados-2023,B,Group,FY2023,Gastos por retribuciones a los empleados,-255207,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Gastos_por_amortizacion-2025,B,Group,FY2025,Gastos por amortización,-132948,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gastos_por_amortizacion-2024,B,Group,FY2024,Gastos por amortización,-117720,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gastos_por_amortizacion-2023,B,Group,FY2023,Gastos por amortización,-87210,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Perdidas_por_deterioro_de_activos_no_corrientes-2025,B,Group,FY2025,Pérdidas por deterioro de activos no corrientes,-2362,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Perdidas_por_deterioro_de_activos_no_corrientes-2024,B,Group,FY2024,Pérdidas por deterioro de activos no corrientes,-5231,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Perdidas_por_deterioro_de_activos_no_corrientes-2023,B,Group,FY2023,Pérdidas por deterioro de activos no corrientes,-5659,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Otros_gastos-2025,B,Group,FY2025,Otros gastos,-203291,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Otros_gastos-2024,B,Group,FY2024,Otros gastos,-206370,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Otros_gastos-2023,B,Group,FY2023,Otros gastos,-207045,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Resultado_de_explotacion-2025,B,Group,FY2025,Resultado de explotación,292068,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Resultado_de_explotacion-2024,B,Group,FY2024,Resultado de explotación,331008,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Resultado_de_explotacion-2023,B,Group,FY2023,Resultado de explotación,267508,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Ingresos_financieros-2025,B,Group,FY2025,Ingresos financieros,15101,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Ingresos_financieros-2024,B,Group,FY2024,Ingresos financieros,14267,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Ingresos_financieros-2023,B,Group,FY2023,Ingresos financieros,8483,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Gastos_financieros-2025,B,Group,FY2025,Gastos financieros,-31001,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gastos_financieros-2024,B,Group,FY2024,Gastos financieros,-42551,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gastos_financieros-2023,B,Group,FY2023,Gastos financieros,-12949,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Participacion_en_resultados_puesta_en_equivalencia-2025,B,Group,FY2025,Participación en resultados puesta en equivalencia,493,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Participacion_en_resultados_puesta_en_equivalencia-2024,B,Group,FY2024,Participación en resultados puesta en equivalencia,494,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Participacion_en_resultados_puesta_en_equivalencia-2023,B,Group,FY2023,Participación en resultados puesta en equivalencia,5607,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Beneficio_antes_de_impuestos_act_continuadas-2025,B,Group,FY2025,Beneficio antes de impuestos act. continuadas,276661,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_antes_de_impuestos_act_continuadas-2024,B,Group,FY2024,Beneficio antes de impuestos act. continuadas,303218,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_antes_de_impuestos_act_continuadas-2023,B,Group,FY2023,Beneficio antes de impuestos act. continuadas,268649,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Gasto_por_impuesto_sobre_las_ganancias-2025,B,Group,FY2025,Gasto por impuesto sobre las ganancias,-67320,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gasto_por_impuesto_sobre_las_ganancias-2024,B,Group,FY2024,Gasto por impuesto sobre las ganancias,-64968,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Gasto_por_impuesto_sobre_las_ganancias-2023,B,Group,FY2023,Gasto por impuesto sobre las ganancias,-54813,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Beneficio_act_continuadas-2025,B,Group,FY2025,Beneficio act. continuadas,209341,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_act_continuadas-2024,B,Group,FY2024,Beneficio act. continuadas,238250,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_act_continuadas-2023,B,Group,FY2023,Beneficio act. continuadas,213836,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Beneficio_act_discontinuadas-2025,B,Group,FY2025,Beneficio act. discontinuadas,0,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_act_discontinuadas-2024,B,Group,FY2024,Beneficio act. discontinuadas,60065,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_act_discontinuadas-2023,B,Group,FY2023,Beneficio act. discontinuadas,19559,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+PL-Beneficio_del_ejercicio-2025,B,Group,FY2025,Beneficio del ejercicio,209341,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_del_ejercicio-2024,B,Group,FY2024,Beneficio del ejercicio,298315,kEUR,D25,p195 Cuenta de PyG consolidada,
+PL-Beneficio_del_ejercicio-2023,B,Group,FY2023,Beneficio del ejercicio,233395,kEUR,D24,p194 Cuenta de PyG consolidada (2023 re-expresado),2023 includes Italy as continuing in original; restated per D24 nota 2(b)
+BS-Inmovilizado_material-2025,B,Group,31/12/2025,Inmovilizado material,1135129,kEUR,D25,p193-194 Balance consolidado,
+BS-Inmovilizado_material-2024,B,Group,31/12/2024,Inmovilizado material,1098480,kEUR,D25,p193-194 Balance consolidado,
+BS-Inmovilizado_material-2023,B,Group,31/12/2023,Inmovilizado material,1162785,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Activos_por_derechos_de_uso-2025,B,Group,31/12/2025,Activos por derechos de uso,46681,kEUR,D25,p193-194 Balance consolidado,
+BS-Activos_por_derechos_de_uso-2024,B,Group,31/12/2024,Activos por derechos de uso,43075,kEUR,D25,p193-194 Balance consolidado,
+BS-Activos_por_derechos_de_uso-2023,B,Group,31/12/2023,Activos por derechos de uso,44446,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Fondo_de_comercio-2025,B,Group,31/12/2025,Fondo de comercio,258793,kEUR,D25,p193-194 Balance consolidado,
+BS-Fondo_de_comercio-2024,B,Group,31/12/2024,Fondo de comercio,258675,kEUR,D25,p193-194 Balance consolidado,
+BS-Fondo_de_comercio-2023,B,Group,31/12/2023,Fondo de comercio,275114,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otros_activos_intangibles-2025,B,Group,31/12/2025,Otros activos intangibles,97596,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_intangibles-2024,B,Group,31/12/2024,Otros activos intangibles,109688,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_intangibles-2023,B,Group,31/12/2023,Otros activos intangibles,135196,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otros_activos_financieros-2025,B,Group,31/12/2025,Otros activos financieros,1436,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_financieros-2024,B,Group,31/12/2024,Otros activos financieros,1570,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_financieros-2023,B,Group,31/12/2023,Otros activos financieros,6994,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Inversiones_metodo_participacion-2025,B,Group,31/12/2025,Inversiones método participación,6712,kEUR,D25,p193-194 Balance consolidado,
+BS-Inversiones_metodo_participacion-2024,B,Group,31/12/2024,Inversiones método participación,6546,kEUR,D25,p193-194 Balance consolidado,
+BS-Inversiones_metodo_participacion-2023,B,Group,31/12/2023,Inversiones método participación,0,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Activos_por_impuestos_diferidos-2025,B,Group,31/12/2025,Activos por impuestos diferidos,47832,kEUR,D25,p193-194 Balance consolidado,
+BS-Activos_por_impuestos_diferidos-2024,B,Group,31/12/2024,Activos por impuestos diferidos,32545,kEUR,D25,p193-194 Balance consolidado,
+BS-Activos_por_impuestos_diferidos-2023,B,Group,31/12/2023,Activos por impuestos diferidos,57410,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Derivados_no_corriente_activo-2025,B,Group,31/12/2025,"Derivados (no corriente, activo)",591,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_no_corriente_activo-2024,B,Group,31/12/2024,"Derivados (no corriente, activo)",3923,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_no_corriente_activo-2023,B,Group,31/12/2023,"Derivados (no corriente, activo)",10483,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otros_activos_no_corrientes-2025,B,Group,31/12/2025,Otros activos no corrientes,6903,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_no_corrientes-2024,B,Group,31/12/2024,Otros activos no corrientes,942,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_no_corrientes-2023,B,Group,31/12/2023,Otros activos no corrientes,104,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_activos_no_corrientes-2025,B,Group,31/12/2025,Total activos no corrientes,1601673,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_activos_no_corrientes-2024,B,Group,31/12/2024,Total activos no corrientes,1555444,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_activos_no_corrientes-2023,B,Group,31/12/2023,Total activos no corrientes,1692532,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Existencias-2025,B,Group,31/12/2025,Existencias,252454,kEUR,D25,p193-194 Balance consolidado,
+BS-Existencias-2024,B,Group,31/12/2024,Existencias,249077,kEUR,D25,p193-194 Balance consolidado,
+BS-Existencias-2023,B,Group,31/12/2023,Existencias,336011,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Deudores_comerciales_y_otras_cuentas_a_cobrar-2025,B,Group,31/12/2025,Deudores comerciales y otras cuentas a cobrar,315821,kEUR,D25,p193-194 Balance consolidado,
+BS-Deudores_comerciales_y_otras_cuentas_a_cobrar-2024,B,Group,31/12/2024,Deudores comerciales y otras cuentas a cobrar,342215,kEUR,D25,p193-194 Balance consolidado,
+BS-Deudores_comerciales_y_otras_cuentas_a_cobrar-2023,B,Group,31/12/2023,Deudores comerciales y otras cuentas a cobrar,354302,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Activos_por_impuesto_corriente-2025,B,Group,31/12/2025,Activos por impuesto corriente,17487,kEUR,D25,p193-194 Balance consolidado,
+BS-Activos_por_impuesto_corriente-2024,B,Group,31/12/2024,Activos por impuesto corriente,16345,kEUR,D25,p193-194 Balance consolidado,
+BS-Activos_por_impuesto_corriente-2023,B,Group,31/12/2023,Activos por impuesto corriente,9123,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Derivados_corriente_activo-2025,B,Group,31/12/2025,"Derivados (corriente, activo)",1157,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_corriente_activo-2024,B,Group,31/12/2024,"Derivados (corriente, activo)",25567,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_corriente_activo-2023,B,Group,31/12/2023,"Derivados (corriente, activo)",0,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otros_activos_corrientes-2025,B,Group,31/12/2025,Otros activos corrientes,17288,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_corrientes-2024,B,Group,31/12/2024,Otros activos corrientes,19430,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_activos_corrientes-2023,B,Group,31/12/2023,Otros activos corrientes,35453,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Efectivo_y_equivalentes-2025,B,Group,31/12/2025,Efectivo y equivalentes,108352,kEUR,D25,p193-194 Balance consolidado,
+BS-Efectivo_y_equivalentes-2024,B,Group,31/12/2024,Efectivo y equivalentes,100094,kEUR,D25,p193-194 Balance consolidado,
+BS-Efectivo_y_equivalentes-2023,B,Group,31/12/2023,Efectivo y equivalentes,81506,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_activos_corrientes-2025,B,Group,31/12/2025,Total activos corrientes,712559,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_activos_corrientes-2024,B,Group,31/12/2024,Total activos corrientes,752728,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_activos_corrientes-2023,B,Group,31/12/2023,Total activos corrientes,816395,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_activo-2025,B,Group,31/12/2025,Total activo,2314232,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_activo-2024,B,Group,31/12/2024,Total activo,2308172,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_activo-2023,B,Group,31/12/2023,Total activo,2508927,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Capital_social-2025,B,Group,31/12/2025,Capital social,35910,kEUR,D25,p193-194 Balance consolidado,
+BS-Capital_social-2024,B,Group,31/12/2024,Capital social,34200,kEUR,D25,p193-194 Balance consolidado,
+BS-Capital_social-2023,B,Group,31/12/2023,Capital social,32908,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otras_reservas-2025,B,Group,31/12/2025,Otras reservas,9150,kEUR,D25,p193-194 Balance consolidado,
+BS-Otras_reservas-2024,B,Group,31/12/2024,Otras reservas,8892,kEUR,D25,p193-194 Balance consolidado,
+BS-Otras_reservas-2023,B,Group,31/12/2023,Otras reservas,8579,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Ganancias_acumuladas-2025,B,Group,31/12/2025,Ganancias acumuladas,1490830,kEUR,D25,p193-194 Balance consolidado,
+BS-Ganancias_acumuladas-2024,B,Group,31/12/2024,Ganancias acumuladas,1336128,kEUR,D25,p193-194 Balance consolidado,
+BS-Ganancias_acumuladas-2023,B,Group,31/12/2023,Ganancias acumuladas,1244478,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Acciones_propias-2025,B,Group,31/12/2025,Acciones propias,-2097,kEUR,D25,p193-194 Balance consolidado,
+BS-Acciones_propias-2024,B,Group,31/12/2024,Acciones propias,0,kEUR,D25,p193-194 Balance consolidado,
+BS-Acciones_propias-2023,B,Group,31/12/2023,Acciones propias,0,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otro_resultado_global-2025,B,Group,31/12/2025,Otro resultado global,-77577,kEUR,D25,p193-194 Balance consolidado,
+BS-Otro_resultado_global-2024,B,Group,31/12/2024,Otro resultado global,-31843,kEUR,D25,p193-194 Balance consolidado,
+BS-Otro_resultado_global-2023,B,Group,31/12/2023,Otro resultado global,-28789,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Dividendo_a_cuenta-2025,B,Group,31/12/2025,Dividendo a cuenta,-43338,kEUR,D25,p193-194 Balance consolidado,
+BS-Dividendo_a_cuenta-2024,B,Group,31/12/2024,Dividendo a cuenta,-37547,kEUR,D25,p193-194 Balance consolidado,
+BS-Dividendo_a_cuenta-2023,B,Group,31/12/2023,Dividendo a cuenta,-32844,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Patrimonio_neto-2025,B,Group,31/12/2025,Patrimonio neto,1412878,kEUR,D25,p193-194 Balance consolidado,
+BS-Patrimonio_neto-2024,B,Group,31/12/2024,Patrimonio neto,1309830,kEUR,D25,p193-194 Balance consolidado,
+BS-Patrimonio_neto-2023,B,Group,31/12/2023,Patrimonio neto,1224332,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Ingresos_diferidos-2025,B,Group,31/12/2025,Ingresos diferidos,41117,kEUR,D25,p193-194 Balance consolidado,
+BS-Ingresos_diferidos-2024,B,Group,31/12/2024,Ingresos diferidos,8291,kEUR,D25,p193-194 Balance consolidado,
+BS-Ingresos_diferidos-2023,B,Group,31/12/2023,Ingresos diferidos,9388,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Pasivos_financieros_no_corrientes-2025,B,Group,31/12/2025,Pasivos financieros no corrientes,196080,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_financieros_no_corrientes-2024,B,Group,31/12/2024,Pasivos financieros no corrientes,300624,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_financieros_no_corrientes-2023,B,Group,31/12/2023,Pasivos financieros no corrientes,414277,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Derivados_no_corriente_pasivo-2025,B,Group,31/12/2025,"Derivados (no corriente, pasivo)",6938,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_no_corriente_pasivo-2024,B,Group,31/12/2024,"Derivados (no corriente, pasivo)",0,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_no_corriente_pasivo-2023,B,Group,31/12/2023,"Derivados (no corriente, pasivo)",0,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Pasivos_por_impuestos_diferidos-2025,B,Group,31/12/2025,Pasivos por impuestos diferidos,140295,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_por_impuestos_diferidos-2024,B,Group,31/12/2024,Pasivos por impuestos diferidos,136746,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_por_impuestos_diferidos-2023,B,Group,31/12/2023,Pasivos por impuestos diferidos,129868,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Provisiones_no_corrientes-2025,B,Group,31/12/2025,Provisiones no corrientes,62687,kEUR,D25,p193-194 Balance consolidado,
+BS-Provisiones_no_corrientes-2024,B,Group,31/12/2024,Provisiones no corrientes,66560,kEUR,D25,p193-194 Balance consolidado,
+BS-Provisiones_no_corrientes-2023,B,Group,31/12/2023,Provisiones no corrientes,85107,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otros_pasivos_no_corrientes-2025,B,Group,31/12/2025,Otros pasivos no corrientes,2097,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_pasivos_no_corrientes-2024,B,Group,31/12/2024,Otros pasivos no corrientes,2236,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_pasivos_no_corrientes-2023,B,Group,31/12/2023,Otros pasivos no corrientes,5728,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_pasivos_no_corrientes-2025,B,Group,31/12/2025,Total pasivos no corrientes,449214,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_pasivos_no_corrientes-2024,B,Group,31/12/2024,Total pasivos no corrientes,514457,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_pasivos_no_corrientes-2023,B,Group,31/12/2023,Total pasivos no corrientes,644368,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Pasivos_financieros_corrientes-2025,B,Group,31/12/2025,Pasivos financieros corrientes,66833,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_financieros_corrientes-2024,B,Group,31/12/2024,Pasivos financieros corrientes,92688,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_financieros_corrientes-2023,B,Group,31/12/2023,Pasivos financieros corrientes,184771,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Derivados_corriente_pasivo-2025,B,Group,31/12/2025,"Derivados (corriente, pasivo)",1235,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_corriente_pasivo-2024,B,Group,31/12/2024,"Derivados (corriente, pasivo)",64,kEUR,D25,p193-194 Balance consolidado,
+BS-Derivados_corriente_pasivo-2023,B,Group,31/12/2023,"Derivados (corriente, pasivo)",2961,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Acreedores_comerciales_y_otras_cuentas_a_pagar-2025,B,Group,31/12/2025,Acreedores comerciales y otras cuentas a pagar,352841,kEUR,D25,p193-194 Balance consolidado,
+BS-Acreedores_comerciales_y_otras_cuentas_a_pagar-2024,B,Group,31/12/2024,Acreedores comerciales y otras cuentas a pagar,354952,kEUR,D25,p193-194 Balance consolidado,
+BS-Acreedores_comerciales_y_otras_cuentas_a_pagar-2023,B,Group,31/12/2023,Acreedores comerciales y otras cuentas a pagar,383080,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Pasivos_por_impuesto_corriente-2025,B,Group,31/12/2025,Pasivos por impuesto corriente,3298,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_por_impuesto_corriente-2024,B,Group,31/12/2024,Pasivos por impuesto corriente,3883,kEUR,D25,p193-194 Balance consolidado,
+BS-Pasivos_por_impuesto_corriente-2023,B,Group,31/12/2023,Pasivos por impuesto corriente,33929,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Provisiones_corrientes-2025,B,Group,31/12/2025,Provisiones corrientes,1493,kEUR,D25,p193-194 Balance consolidado,
+BS-Provisiones_corrientes-2024,B,Group,31/12/2024,Provisiones corrientes,1450,kEUR,D25,p193-194 Balance consolidado,
+BS-Provisiones_corrientes-2023,B,Group,31/12/2023,Provisiones corrientes,3286,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Otros_pasivos_corrientes-2025,B,Group,31/12/2025,Otros pasivos corrientes,26440,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_pasivos_corrientes-2024,B,Group,31/12/2024,Otros pasivos corrientes,30848,kEUR,D25,p193-194 Balance consolidado,
+BS-Otros_pasivos_corrientes-2023,B,Group,31/12/2023,Otros pasivos corrientes,32200,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_pasivos_corrientes-2025,B,Group,31/12/2025,Total pasivos corrientes,452140,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_pasivos_corrientes-2024,B,Group,31/12/2024,Total pasivos corrientes,483885,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_pasivos_corrientes-2023,B,Group,31/12/2023,Total pasivos corrientes,640227,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_pasivo-2025,B,Group,31/12/2025,Total pasivo,901354,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_pasivo-2024,B,Group,31/12/2024,Total pasivo,998342,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_pasivo-2023,B,Group,31/12/2023,Total pasivo,1284595,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+BS-Total_patrimonio_neto_y_pasivo-2025,B,Group,31/12/2025,Total patrimonio neto y pasivo,2314232,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_patrimonio_neto_y_pasivo-2024,B,Group,31/12/2024,Total patrimonio neto y pasivo,2308172,kEUR,D25,p193-194 Balance consolidado,
+BS-Total_patrimonio_neto_y_pasivo-2023,B,Group,31/12/2023,Total patrimonio neto y pasivo,2508927,kEUR,D24,p192-193 Balance consolidado (2023 re-expresado),Includes Italy (sold July 2024)
+WC-Clientes_por_ventas_y_prestacion_de_servicios_bruto-2025,B,Group,31/12/2025,Clientes por ventas y prestación de servicios (bruto),306588,kEUR,D25/D24,D25 p250 nota 12 / D24 p255 nota 12,
+WC-Clientes_por_ventas_y_prestacion_de_servicios_bruto-2024,B,Group,31/12/2024,Clientes por ventas y prestación de servicios (bruto),344965,kEUR,D25/D24,D25 p250 nota 12 / D24 p255 nota 12,
+WC-Clientes_por_ventas_y_prestacion_de_servicios_bruto-2023,B,Group,31/12/2023,Clientes por ventas y prestación de servicios (bruto),354233,kEUR,D25/D24,D25 p250 nota 12 / D24 p255 nota 12,
+WC-Correccion_por_incobrabilidad-2025,B,Group,31/12/2025,Corrección por incobrabilidad,-9858,kEUR,D25/D24,D25 p250 nota 12 / D24 p255 nota 12,
+WC-Correccion_por_incobrabilidad-2024,B,Group,31/12/2024,Corrección por incobrabilidad,-11086,kEUR,D25/D24,D25 p250 nota 12 / D24 p255 nota 12,
+WC-Correccion_por_incobrabilidad-2023,B,Group,31/12/2023,Corrección por incobrabilidad,-9904,kEUR,D25/D24,D25 p250 nota 12 / D24 p255 nota 12,
+WC-Existencias_brutas-2025,B,Group,31/12/2025,Existencias brutas,287058,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Existencias_brutas-2024,B,Group,31/12/2024,Existencias brutas,282401,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Existencias_brutas-2023,B,Group,31/12/2023,Existencias brutas,366283,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Correccion_valorativa_existencias-2025,B,Group,31/12/2025,Corrección valorativa existencias,-34604,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Correccion_valorativa_existencias-2024,B,Group,31/12/2024,Corrección valorativa existencias,-33324,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Correccion_valorativa_existencias-2023,B,Group,31/12/2023,Corrección valorativa existencias,-30272,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Productos_terminados_y_en_curso_bruto-2025,B,Group,31/12/2025,Productos terminados y en curso (bruto),177584,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Productos_terminados_y_en_curso_bruto-2024,B,Group,31/12/2024,Productos terminados y en curso (bruto),181000,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Productos_terminados_y_en_curso_bruto-2023,B,Group,31/12/2023,Productos terminados y en curso (bruto),245235,kEUR,D25/D24,D25 p249 nota 11 / D24 p254 nota 11,
+WC-Acreedores_comerciales-2025,B,Group,31/12/2025,Acreedores comerciales,243785,kEUR,D25/D24,D25 p260 nota 17 / D24 p267 nota 17,
+WC-Acreedores_comerciales-2024,B,Group,31/12/2024,Acreedores comerciales,264502,kEUR,D25/D24,D25 p260 nota 17 / D24 p267 nota 17,
+WC-Acreedores_comerciales-2023,B,Group,31/12/2023,Acreedores comerciales,292343,kEUR,D25/D24,D25 p260 nota 17 / D24 p267 nota 17,
+WC-Proveedores_de_inmovilizado-2025,B,Group,31/12/2025,Proveedores de inmovilizado,12244,kEUR,D25/D24,D25 p260 nota 17 / D24 p267 nota 17,
+WC-Proveedores_de_inmovilizado-2024,B,Group,31/12/2024,Proveedores de inmovilizado,19803,kEUR,D25/D24,D25 p260 nota 17 / D24 p267 nota 17,
+WC-Proveedores_de_inmovilizado-2023,B,Group,31/12/2023,Proveedores de inmovilizado,14750,kEUR,D25/D24,D25 p260 nota 17 / D24 p267 nota 17,
+WC-confirming-2025,B,Group,31/12/2025,Saldos con confirming en acreedores comerciales,39243,kEUR,D25,p260 nota 17,
+WC-confirming-2024,B,Group,31/12/2024,Saldos con confirming en acreedores comerciales,27848,kEUR,D25,p260 nota 17,
+WC-PMP-ES-2025,B-check,Spanish companies,FY2025,Periodo medio de pago a proveedores (Ley 15/2010),43.46,days,D25,p261 nota 18,Spanish entities only; legal definition differs from DPO
+WC-PMP-ES-2024,B-check,Spanish companies,FY2024,Periodo medio de pago a proveedores (Ley 15/2010),49.95,days,D25,p261 nota 18,Spanish entities only; legal definition differs from DPO
+WC-factoring-2025,B,Group,31/12/2025,Cuentas a cobrar anticipadas o descontadas,0,kEUR,D25,p250 nota 12,Stated: no receivables discounted with financial institutions at 2025 and 2024
+PL-compras-netas-2025,B,Group,FY2025,Compras netas materias primas y auxiliares,-587523,kEUR,D25,p264 nota 23,
+PL-compras-netas-2024,B,Group,FY2024,Compras netas materias primas y auxiliares,-587428,kEUR,D25,p264 nota 23,
+CF-Efectivo_neto_actividades_de_explotacion-2025,B,Group,FY2025,Efectivo neto actividades de explotación,380287,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Efectivo_neto_actividades_de_explotacion-2024,B,Group,FY2024,Efectivo neto actividades de explotación,362516,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_existencias_CF-2025,B,Group,FY2025,Variación existencias (CF),-2097,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_existencias_CF-2024,B,Group,FY2024,Variación existencias (CF),36800,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_deudores_CF-2025,B,Group,FY2025,Variación deudores (CF),25166,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_deudores_CF-2024,B,Group,FY2024,Variación deudores (CF),-15655,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_acreedores_CF-2025,B,Group,FY2025,Variación acreedores (CF),-2914,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_acreedores_CF-2024,B,Group,FY2024,Variación acreedores (CF),3916,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_otros_activos_y_pasivos_CF-2025,B,Group,FY2025,Variación otros activos y pasivos (CF),-23477,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Variacion_otros_activos_y_pasivos_CF-2024,B,Group,FY2024,Variación otros activos y pasivos (CF),-106417,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Efecto_conversion_en_circulante_CF-2025,B,Group,FY2025,Efecto conversión en circulante (CF),4121,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Efecto_conversion_en_circulante_CF-2024,B,Group,FY2024,Efecto conversión en circulante (CF),-3638,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_de_intereses-2025,B,Group,FY2025,Pagos de intereses,-20800,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_de_intereses-2024,B,Group,FY2024,Pagos de intereses,-32100,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Cobros_de_intereses-2025,B,Group,FY2025,Cobros de intereses,7509,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Cobros_de_intereses-2024,B,Group,FY2024,Cobros de intereses,11200,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_impuestos_sobre_las_ganancias-2025,B,Group,FY2025,Pagos por impuestos sobre las ganancias,-40757,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_impuestos_sobre_las_ganancias-2024,B,Group,FY2024,Pagos por impuestos sobre las ganancias,-70100,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_adquisicion_de_inmovilizado_material-2025,B,Group,FY2025,Pagos por adquisición de inmovilizado material,-178746,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_adquisicion_de_inmovilizado_material-2024,B,Group,FY2024,Pagos por adquisición de inmovilizado material,-160063,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_adquisicion_de_activos_intangibles-2025,B,Group,FY2025,Pagos por adquisición de activos intangibles,-9757,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_adquisicion_de_activos_intangibles-2024,B,Group,FY2024,Pagos por adquisición de activos intangibles,-8737,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Dividendos_pagados-2025,B,Group,FY2025,Dividendos pagados,-51833,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Dividendos_pagados-2024,B,Group,FY2024,Dividendos pagados,-173938,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_rescate_de_acciones_propias-2025,B,Group,FY2025,Pagos por rescate de acciones propias,-1294,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Pagos_por_rescate_de_acciones_propias-2024,B,Group,FY2024,Pagos por rescate de acciones propias,-31122,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Aumento_neto_de_efectivo-2025,B,Group,FY2025,Aumento neto de efectivo,8258,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+CF-Aumento_neto_de_efectivo-2024,B,Group,FY2024,Aumento neto de efectivo,18588,kEUR,D25,p198 Estado de flujos de efectivo consolidado,
+OCI-CTA-2025,B,Group,FY2025,Diferencias de conversión (OCI del ejercicio),-16284,kEUR,D25,p196 Estado del resultado global; p253 nota 14(i),Mainly GBP depreciation vs EUR (per note)
+OCI-CTA-2024,B,Group,FY2024,Diferencias de conversión (OCI del ejercicio),-22092,kEUR,D25,p196 Estado del resultado global,
+EQ-CTA-acum-2025,B,Group,31/12/2025,Diferencias de conversión acumuladas,-69864,kEUR,D25,p197 Estado de cambios en el PN,
+EQ-CTA-acum-2024,B,Group,31/12/2024,Diferencias de conversión acumuladas,-53580,kEUR,D25,p197 Estado de cambios en el PN,
+EQ-CTA-acum-2023,B,Group,31/12/2023,Diferencias de conversión acumuladas,-31488,kEUR,D25,p197 Estado de cambios en el PN,
+SEG-Vidrala_Europe-Ventas_y_prestacion_de_servicios-2025,A-calibration,Vidrala Europe,FY2025,Ventas y prestación de servicios,714913,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Ventas_y_prestacion_de_servicios-2025,A-calibration,UK & Ireland,FY2025,Ventas y prestación de servicios,574097,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Ventas_y_prestacion_de_servicios-2025,A-calibration,Brazil,FY2025,Ventas y prestación de servicios,178267,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Otros_ingresos-2025,A-calibration,Vidrala Europe,FY2025,Otros ingresos,6731,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Otros_ingresos-2025,A-calibration,UK & Ireland,FY2025,Otros ingresos,33291,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Otros_ingresos-2025,A-calibration,Brazil,FY2025,Otros ingresos,7944,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Variacion_de_existencias_PT_y_en_curso-2025,A-calibration,Vidrala Europe,FY2025,Variación de existencias PT y en curso,-6708,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Variacion_de_existencias_PT_y_en_curso-2025,A-calibration,UK & Ireland,FY2025,Variación de existencias PT y en curso,-825,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Variacion_de_existencias_PT_y_en_curso-2025,A-calibration,Brazil,FY2025,Variación de existencias PT y en curso,5587,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Consumos-2025,A-calibration,Vidrala Europe,FY2025,Consumos,-258511,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Consumos-2025,A-calibration,UK & Ireland,FY2025,Consumos,-230866,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Consumos-2025,A-calibration,Brazil,FY2025,Consumos,-92823,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Gastos_de_personal-2025,A-calibration,Vidrala Europe,FY2025,Gastos de personal,-118772,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Gastos_de_personal-2025,A-calibration,UK & Ireland,FY2025,Gastos de personal,-163591,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Gastos_de_personal-2025,A-calibration,Brazil,FY2025,Gastos de personal,-18065,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Amortizacion-2025,A-calibration,Vidrala Europe,FY2025,Amortización,-57755,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Amortizacion-2025,A-calibration,UK & Ireland,FY2025,Amortización,-53705,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Amortizacion-2025,A-calibration,Brazil,FY2025,Amortización,-21488,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Deterioro_activos_no_corrientes-2025,A-calibration,Vidrala Europe,FY2025,Deterioro activos no corrientes,-1717,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Deterioro_activos_no_corrientes-2025,A-calibration,UK & Ireland,FY2025,Deterioro activos no corrientes,-645,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Deterioro_activos_no_corrientes-2025,A-calibration,Brazil,FY2025,Deterioro activos no corrientes,0,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Otros_gastos-2025,A-calibration,Vidrala Europe,FY2025,Otros gastos,-106581,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Otros_gastos-2025,A-calibration,UK & Ireland,FY2025,Otros gastos,-91162,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Otros_gastos-2025,A-calibration,Brazil,FY2025,Otros gastos,-5548,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Ingresos_financieros-2025,A-calibration,Vidrala Europe,FY2025,Ingresos financieros,3294,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Ingresos_financieros-2025,A-calibration,UK & Ireland,FY2025,Ingresos financieros,7235,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Ingresos_financieros-2025,A-calibration,Brazil,FY2025,Ingresos financieros,4572,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Gastos_financieros-2025,A-calibration,Vidrala Europe,FY2025,Gastos financieros,-9781,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Gastos_financieros-2025,A-calibration,UK & Ireland,FY2025,Gastos financieros,-2313,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Gastos_financieros-2025,A-calibration,Brazil,FY2025,Gastos financieros,-18907,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Puesta_en_equivalencia-2025,A-calibration,Vidrala Europe,FY2025,Puesta en equivalencia,68,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Puesta_en_equivalencia-2025,A-calibration,UK & Ireland,FY2025,Puesta en equivalencia,425,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Puesta_en_equivalencia-2025,A-calibration,Brazil,FY2025,Puesta en equivalencia,0,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Beneficio_antes_de_impuestos-2025,A-calibration,Vidrala Europe,FY2025,Beneficio antes de impuestos,165181,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Beneficio_antes_de_impuestos-2025,A-calibration,UK & Ireland,FY2025,Beneficio antes de impuestos,71941,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Beneficio_antes_de_impuestos-2025,A-calibration,Brazil,FY2025,Beneficio antes de impuestos,39539,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Impuesto-2025,A-calibration,Vidrala Europe,FY2025,Impuesto,-35850,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Impuesto-2025,A-calibration,UK & Ireland,FY2025,Impuesto,-19430,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Impuesto-2025,A-calibration,Brazil,FY2025,Impuesto,-12040,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Beneficio_del_ejercicio-2025,A-calibration,Vidrala Europe,FY2025,Beneficio del ejercicio,129331,kEUR,D25,p217 nota 4 segmentos,
+SEG-UK_Ireland-Beneficio_del_ejercicio-2025,A-calibration,UK & Ireland,FY2025,Beneficio del ejercicio,52511,kEUR,D25,p217 nota 4 segmentos,
+SEG-Brazil-Beneficio_del_ejercicio-2025,A-calibration,Brazil,FY2025,Beneficio del ejercicio,27499,kEUR,D25,p217 nota 4 segmentos,
+SEG-Vidrala_Europe-Ventas_y_prestacion_de_servicios-2024,A-calibration,Vidrala Europe,FY2024,Ventas y prestación de servicios,742267,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Ventas_y_prestacion_de_servicios-2024,context,Italy,FY2024,Ventas y prestación de servicios,17016,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Ventas_y_prestacion_de_servicios-2024,A-calibration,UK & Ireland,FY2024,Ventas y prestación de servicios,632042,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Ventas_y_prestacion_de_servicios-2024,A-calibration,Brazil,FY2024,Ventas y prestación de servicios,199852,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Otros_ingresos-2024,A-calibration,Vidrala Europe,FY2024,Otros ingresos,16349,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Otros_ingresos-2024,context,Italy,FY2024,Otros ingresos,111,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Otros_ingresos-2024,A-calibration,UK & Ireland,FY2024,Otros ingresos,9663,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Otros_ingresos-2024,A-calibration,Brazil,FY2024,Otros ingresos,2064,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Variacion_de_existencias_PT_y_en_curso-2024,A-calibration,Vidrala Europe,FY2024,Variación de existencias PT y en curso,-39871,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Variacion_de_existencias_PT_y_en_curso-2024,context,Italy,FY2024,Variación de existencias PT y en curso,3514,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Variacion_de_existencias_PT_y_en_curso-2024,A-calibration,UK & Ireland,FY2024,Variación de existencias PT y en curso,-25070,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Variacion_de_existencias_PT_y_en_curso-2024,A-calibration,Brazil,FY2024,Variación de existencias PT y en curso,-3660,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Consumos-2024,A-calibration,Vidrala Europe,FY2024,Consumos,-251948,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Consumos-2024,context,Italy,FY2024,Consumos,-10218,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Consumos-2024,A-calibration,UK & Ireland,FY2024,Consumos,-249858,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Consumos-2024,A-calibration,Brazil,FY2024,Consumos,-97251,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Gastos_de_personal-2024,A-calibration,Vidrala Europe,FY2024,Gastos de personal,-121141,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Gastos_de_personal-2024,context,Italy,FY2024,Gastos de personal,-2879,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Gastos_de_personal-2024,A-calibration,UK & Ireland,FY2024,Gastos de personal,-142275,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Gastos_de_personal-2024,A-calibration,Brazil,FY2024,Gastos de personal,-18378,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Amortizacion-2024,A-calibration,Vidrala Europe,FY2024,Amortización,-51196,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Amortizacion-2024,context,Italy,FY2024,Amortización,-1822,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Amortizacion-2024,A-calibration,UK & Ireland,FY2024,Amortización,-48920,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Amortizacion-2024,A-calibration,Brazil,FY2024,Amortización,-15782,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Deterioro_activos_no_corrientes-2024,A-calibration,Vidrala Europe,FY2024,Deterioro activos no corrientes,-4666,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Deterioro_activos_no_corrientes-2024,context,Italy,FY2024,Deterioro activos no corrientes,-4,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Deterioro_activos_no_corrientes-2024,A-calibration,UK & Ireland,FY2024,Deterioro activos no corrientes,-561,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Deterioro_activos_no_corrientes-2024,A-calibration,Brazil,FY2024,Deterioro activos no corrientes,0,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Otros_gastos-2024,A-calibration,Vidrala Europe,FY2024,Otros gastos,-123481,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Otros_gastos-2024,context,Italy,FY2024,Otros gastos,-2965,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Otros_gastos-2024,A-calibration,UK & Ireland,FY2024,Otros gastos,-78728,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Otros_gastos-2024,A-calibration,Brazil,FY2024,Otros gastos,-1196,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Ingresos_financieros-2024,A-calibration,Vidrala Europe,FY2024,Ingresos financieros,7710,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Ingresos_financieros-2024,context,Italy,FY2024,Ingresos financieros,0,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Ingresos_financieros-2024,A-calibration,UK & Ireland,FY2024,Ingresos financieros,2973,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Ingresos_financieros-2024,A-calibration,Brazil,FY2024,Ingresos financieros,3584,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Gastos_financieros-2024,A-calibration,Vidrala Europe,FY2024,Gastos financieros,-10315,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Gastos_financieros-2024,context,Italy,FY2024,Gastos financieros,-614,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Gastos_financieros-2024,A-calibration,UK & Ireland,FY2024,Gastos financieros,-3978,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Gastos_financieros-2024,A-calibration,Brazil,FY2024,Gastos financieros,-27644,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Puesta_en_equivalencia-2024,A-calibration,Vidrala Europe,FY2024,Puesta en equivalencia,145,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Puesta_en_equivalencia-2024,context,Italy,FY2024,Puesta en equivalencia,0,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Puesta_en_equivalencia-2024,A-calibration,UK & Ireland,FY2024,Puesta en equivalencia,349,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Puesta_en_equivalencia-2024,A-calibration,Brazil,FY2024,Puesta en equivalencia,0,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Beneficio_antes_de_impuestos-2024,A-calibration,Vidrala Europe,FY2024,Beneficio antes de impuestos,163853,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Beneficio_antes_de_impuestos-2024,context,Italy,FY2024,Beneficio antes de impuestos,2139,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Beneficio_antes_de_impuestos-2024,A-calibration,UK & Ireland,FY2024,Beneficio antes de impuestos,95637,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Beneficio_antes_de_impuestos-2024,A-calibration,Brazil,FY2024,Beneficio antes de impuestos,41589,kEUR,D25,p218 nota 4 segmentos,
+SEG-Vidrala_Europe-Impuesto-2024,A-calibration,Vidrala Europe,FY2024,Impuesto,-26509,kEUR,D25,p218 nota 4 segmentos,
+SEG-Italy-Impuesto-2024,context,Italy,FY2024,Impuesto,-160,kEUR,D25,p218 nota 4 segmentos,"Italy: Jan-Feb 2024 only, then discontinued"
+SEG-UK_Ireland-Impuesto-2024,A-calibration,UK & Ireland,FY2024,Impuesto,-25599,kEUR,D25,p218 nota 4 segmentos,
+SEG-Brazil-Impuesto-2024,A-calibration,Brazil,FY2024,Impuesto,-12700,kEUR,D25,p218 nota 4 segmentos,
+SEG-UK-restructuring-2025,B,UK & Ireland,FY2025,Costes de reestructuración incluidos en el segmento,-13668,kEUR,D25,p218 nota 4; p265 nota 25,
+SEG-ES-sales-2025,context,Spain,FY2025,Ventas en España (dentro de Vidrala Europe),431165,kEUR,D25,p218 nota 4,
+SEG-ES-sales-2024,context,Spain,FY2024,Ventas en España (dentro de Vidrala Europe),439204,kEUR,D25,p218 nota 4,
+SEGBS-Vidrala_Europe-assets-2025,A-calibration,Vidrala Europe,31/12/2025,Activos del segmento,1170721,kEUR,D25,p219 nota 4,
+SEGBS-Vidrala_Europe-liab-2025,A-calibration,Vidrala Europe,31/12/2025,Pasivos del segmento,511827,kEUR,D25,p219 nota 4,
+SEGBS-Vidrala_Europe-capex-2025,A-calibration,Vidrala Europe,FY2025,Inversiones del ejercicio (capex),116431,kEUR,D25,p219 nota 4,
+SEGBS-Vidrala_Europe-assets-2024,A-calibration,Vidrala Europe,31/12/2024,Activos del segmento,1144646,kEUR,D25,p219 nota 4,
+SEGBS-Vidrala_Europe-liab-2024,A-calibration,Vidrala Europe,31/12/2024,Pasivos del segmento,525930,kEUR,D25,p219 nota 4,
+SEGBS-Vidrala_Europe-capex-2024,A-calibration,Vidrala Europe,FY2024,Inversiones del ejercicio (capex),118702,kEUR,D25,p219 nota 4,
+SEGBS-UK_Ireland-assets-2025,A-calibration,UK & Ireland,31/12/2025,Activos del segmento,703158,kEUR,D25,p219 nota 4,
+SEGBS-UK_Ireland-liab-2025,A-calibration,UK & Ireland,31/12/2025,Pasivos del segmento,264548,kEUR,D25,p219 nota 4,
+SEGBS-UK_Ireland-capex-2025,A-calibration,UK & Ireland,FY2025,Inversiones del ejercicio (capex),46512,kEUR,D25,p219 nota 4,
+SEGBS-UK_Ireland-assets-2024,A-calibration,UK & Ireland,31/12/2024,Activos del segmento,726109,kEUR,D25,p219 nota 4,
+SEGBS-UK_Ireland-liab-2024,A-calibration,UK & Ireland,31/12/2024,Pasivos del segmento,262134,kEUR,D25,p219 nota 4,
+SEGBS-UK_Ireland-capex-2024,A-calibration,UK & Ireland,FY2024,Inversiones del ejercicio (capex),40169,kEUR,D25,p219 nota 4,
+SEGBS-Brazil-assets-2025,A-calibration,Brazil,31/12/2025,Activos del segmento,433641,kEUR,D25,p219 nota 4,
+SEGBS-Brazil-liab-2025,A-calibration,Brazil,31/12/2025,Pasivos del segmento,124979,kEUR,D25,p219 nota 4,
+SEGBS-Brazil-capex-2025,A-calibration,Brazil,FY2025,Inversiones del ejercicio (capex),22417,kEUR,D25,p219 nota 4,
+SEGBS-Brazil-assets-2024,A-calibration,Brazil,31/12/2024,Activos del segmento,430871,kEUR,D25,p219 nota 4,
+SEGBS-Brazil-liab-2024,A-calibration,Brazil,31/12/2024,Pasivos del segmento,210278,kEUR,D25,p219 nota 4,
+SEGBS-Brazil-capex-2024,A-calibration,Brazil,FY2024,Inversiones del ejercicio (capex),20505,kEUR,D25,p219 nota 4,
+MR-Vidrala_Europe-sales-Q4 2024,A-calibration,Vidrala Europe,Q4 2024,Ventas (sin prestación de servicios),163.7,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-sales-FY2024,A-calibration,Vidrala Europe,FY2024,Ventas (sin prestación de servicios),740.1,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-sales-Q4 2025,A-calibration,Vidrala Europe,Q4 2025,Ventas (sin prestación de servicios),150.9,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-sales-FY2025,A-calibration,Vidrala Europe,FY2025,Ventas (sin prestación de servicios),713.5,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-ebitda-Q4 2024,A-check,Vidrala Europe,Q4 2024,EBITDA,56.6,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-ebitda-FY2024,A-check,Vidrala Europe,FY2024,EBITDA,222.2,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-ebitda-Q4 2025,A-check,Vidrala Europe,Q4 2025,EBITDA,56.0,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Vidrala_Europe-ebitda-FY2025,A-check,Vidrala Europe,FY2025,EBITDA,231.1,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-sales-Q4 2024,A-calibration,UK & Ireland,Q4 2024,Ventas (sin prestación de servicios),157.9,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-sales-FY2024,A-calibration,UK & Ireland,FY2024,Ventas (sin prestación de servicios),631.8,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-sales-Q4 2025,A-calibration,UK & Ireland,Q4 2025,Ventas (sin prestación de servicios),137.9,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-sales-FY2025,A-calibration,UK & Ireland,FY2025,Ventas (sin prestación de servicios),573.9,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-ebitda-Q4 2024,A-check,UK & Ireland,Q4 2024,EBITDA,38.6,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-ebitda-FY2024,A-check,UK & Ireland,FY2024,EBITDA,145.8,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-ebitda-Q4 2025,A-check,UK & Ireland,Q4 2025,EBITDA (excl. restructuring 13.7m),32.9,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-UK_Ireland-ebitda-FY2025,A-check,UK & Ireland,FY2025,EBITDA (excl. restructuring 13.7m),134.6,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-sales-Q4 2024,A-calibration,Brazil,Q4 2024,Ventas (sin prestación de servicios),50.2,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-sales-FY2024,A-calibration,Brazil,FY2024,Ventas (sin prestación de servicios),199.4,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-sales-Q4 2025,A-calibration,Brazil,Q4 2025,Ventas (sin prestación de servicios),52.0,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-sales-FY2025,A-calibration,Brazil,FY2025,Ventas (sin prestación de servicios),177.8,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-ebitda-Q4 2024,A-check,Brazil,Q4 2024,EBITDA,21.0,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-ebitda-FY2024,A-check,Brazil,FY2024,EBITDA,81.4,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-ebitda-Q4 2025,A-check,Brazil,Q4 2025,EBITDA,23.2,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Brazil-ebitda-FY2025,A-check,Brazil,FY2025,EBITDA,75.4,EURm,D25,"p291 Informe de gestión, Anexo I",
+MR-Italy-sales-FY2024,context,Italy,FY2024 (Jan-Feb),Ventas,17.0,EURm,D25,p291 Anexo I,
+MR-Italy-ebitda-FY2024,context,Italy,FY2024 (Jan-Feb),EBITDA,4.6,EURm,D25,p291 Anexo I,
+APM-EBITDA-2025,B,Group,FY2025,EBITDA recurrente (APM),441046,kEUR,D25,p293 Anexo II,"Excludes 13,668 restructuring; includes IFRS16 effect 8.3m"
+APM-EBITDA-2024,B,Group,FY2024,EBITDA (APM),454.0,EURm,D25,p277 Cifras relevantes,
+APM-margin-2025,B,Group,FY2025,Margen EBITDA,30.1,%,D25,p277,
+APM-margin-2024,B,Group,FY2024,Margen EBITDA,28.6,%,D25,p277,
+APM-EBIT-2025,B,Group,FY2025,"EBIT (APM, excl. restructuring)",305.7,EURm,D25,p277,
+APM-EBIT-2024,B,Group,FY2024,EBIT (APM),331.0,EURm,D25,p277,
+APM-FCF-2025,B,Group,FY2025,Free cash flow (definición Vidrala),200119,kEUR,D25,p293 Anexo II,Defined as change in net debt + dividends + buybacks (+ other items)
+APM-FCF-2024,B,Group,FY2024,Free cash flow (definición Vidrala),206.0,EURm,D25,p277,
+APM-ND-2025,B,Group,31/12/2025,Deuda neta (excl. NIIF 16),105261,kEUR,D25,p293 Anexo II,
+APM-ND-2024,B,Group,31/12/2024,Deuda neta (excl. NIIF 16),248.3,EURm,D25,p277,
+APM-IFRS16-debt-2025,B,Group,31/12/2025,Impacto NIIF 16 en deuda,49.3,EURm,D25,p276,
+APM-IFRS16-debt-2024,B,Group,31/12/2024,Impacto NIIF 16 en deuda,44.9,EURm,D25,p276,
+APM-IFRS16-ebitda-2025,B,Group,FY2025,Impacto NIIF 16 en EBITDA,8.3,EURm,D25,p276,
+APM-IFRS16-ebitda-2024,B,Group,FY2024,Impacto NIIF 16 en EBITDA,6.1,EURm,D25,p276,
+APM-org-sales-2025,B,Group,FY2025,Variación orgánica ventas (divisa constante y perímetro comparable),-5.4,%,D25,p272,
+APM-rep-sales-2025,B,Group,FY2025,Variación reportada ventas,-7.8,%,D25,p272,
+APM-org-ebitda-2025,B,Group,FY2025,Variación orgánica EBITDA,-0.1,%,D25,p272,
+APM-rep-ebitda-2025,B,Group,FY2025,Variación reportada EBITDA,-2.8,%,D25,p272,
+APM-FX-share-sales-2025,B,Group,FY2025,Ventas generadas en divisa extranjera (% del grupo),48.8,%,D25,p230 nota 6,
+APM-FX-share-ebitda-2025,B,Group,FY2025,EBITDA generado en divisa extranjera (% del grupo),49.6,%,D25,p230 nota 6,
+APM-FX-sens-GBP-profit,B,Group,FY2025,Sensibilidad beneficio a depreciación 5% GBP,-1.5,%,D25,p230 nota 6,
+APM-FX-sens-BRL-profit,B,Group,FY2025,Sensibilidad beneficio a depreciación 5% BRL,-0.8,%,D25,p230 nota 6,
+APM-FX-sens-GBP-cash,B,Group,FY2025,Sensibilidad cash flow a depreciación 5% GBP,-2.0,%,D25,p230 nota 6,
+APM-FX-sens-BRL-cash,B,Group,FY2025,Sensibilidad cash flow a depreciación 5% BRL,-0.5,%,D25,p230 nota 6,
+HC-avg-2025,A-calibration,Group,FY2025,Plantilla media,4872,persons,D25,p265 nota 25,
+HC-avg-2024,A-calibration,Group,FY2024,Plantilla media,4886,persons,D25,p265 nota 25,
+PRES-Vidrala_Europe-sales-Q1 2024,A-calibration,Vidrala Europe,Q1 2024,"Ventas (gráfico, redondeado)",196,EURm,P1Q24,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Vidrala_Europe-ebitda-Q1 2024,A-check,Vidrala Europe,Q1 2024,"EBITDA (gráfico, redondeado)",51,EURm,P1Q24,slide 7,Rounded to EURm in chart
+PRES-UK_Ireland-sales-Q1 2024,A-calibration,UK & Ireland,Q1 2024,"Ventas (gráfico, redondeado)",150,EURm,P1Q24,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-UK_Ireland-ebitda-Q1 2024,A-check,UK & Ireland,Q1 2024,"EBITDA (gráfico, redondeado)",30,EURm,P1Q24,slide 7,Rounded to EURm in chart
+PRES-Brazil-sales-Q1 2024,A-calibration,Brazil,Q1 2024,"Ventas (gráfico, redondeado)",56,EURm,P1Q24,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Brazil-ebitda-Q1 2024,A-check,Brazil,Q1 2024,"EBITDA (gráfico, redondeado)",24,EURm,P1Q24,slide 7,Rounded to EURm in chart
+PRES-Vidrala_Europe-sales-9M 2024,A-calibration,Vidrala Europe,9M 2024,"Ventas (gráfico, redondeado)",577,EURm,P9M24,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Vidrala_Europe-ebitda-9M 2024,A-check,Vidrala Europe,9M 2024,"EBITDA (gráfico, redondeado)",166,EURm,P9M24,slide 7,Rounded to EURm in chart
+PRES-UK_Ireland-sales-9M 2024,A-calibration,UK & Ireland,9M 2024,"Ventas (gráfico, redondeado)",474,EURm,P9M24,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-UK_Ireland-ebitda-9M 2024,A-check,UK & Ireland,9M 2024,"EBITDA (gráfico, redondeado)",107,EURm,P9M24,slide 7,Rounded to EURm in chart
+PRES-Brazil-sales-9M 2024,A-calibration,Brazil,9M 2024,"Ventas (gráfico, redondeado)",149,EURm,P9M24,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Brazil-ebitda-9M 2024,A-check,Brazil,9M 2024,"EBITDA (gráfico, redondeado)",60,EURm,P9M24,slide 7,Rounded to EURm in chart
+PRES-Vidrala_Europe-sales-Q1 2025,A-calibration,Vidrala Europe,Q1 2025,"Ventas (gráfico, redondeado)",188,EURm,P1Q25,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Vidrala_Europe-ebitda-Q1 2025,A-check,Vidrala Europe,Q1 2025,"EBITDA (gráfico, redondeado)",57,EURm,P1Q25,slide 7,Rounded to EURm in chart
+PRES-UK_Ireland-sales-Q1 2025,A-calibration,UK & Ireland,Q1 2025,"Ventas (gráfico, redondeado)",138,EURm,P1Q25,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-UK_Ireland-ebitda-Q1 2025,A-check,UK & Ireland,Q1 2025,"EBITDA (gráfico, redondeado)",29,EURm,P1Q25,slide 7,Rounded to EURm in chart
+PRES-Brazil-sales-Q1 2025,A-calibration,Brazil,Q1 2025,"Ventas (gráfico, redondeado)",47,EURm,P1Q25,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Brazil-ebitda-Q1 2025,A-check,Brazil,Q1 2025,"EBITDA (gráfico, redondeado)",19,EURm,P1Q25,slide 7,Rounded to EURm in chart
+PRES-Vidrala_Europe-sales-9M 2025,A-calibration,Vidrala Europe,9M 2025,"Ventas (gráfico, redondeado)",563,EURm,P9M25,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Vidrala_Europe-ebitda-9M 2025,A-check,Vidrala Europe,9M 2025,"EBITDA (gráfico, redondeado)",175,EURm,P9M25,slide 7,Rounded to EURm in chart
+PRES-UK_Ireland-sales-9M 2025,A-calibration,UK & Ireland,9M 2025,"Ventas (gráfico, redondeado)",436,EURm,P9M25,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-UK_Ireland-ebitda-9M 2025,A-check,UK & Ireland,9M 2025,"EBITDA (gráfico, redondeado)",102,EURm,P9M25,slide 7,Rounded to EURm in chart
+PRES-Brazil-sales-9M 2025,A-calibration,Brazil,9M 2025,"Ventas (gráfico, redondeado)",126,EURm,P9M25,slide 7,Rounded to EURm in chart; Vidrala Europe labelled 'Iberia & Rest of EU'
+PRES-Brazil-ebitda-9M 2025,A-check,Brazil,9M 2025,"EBITDA (gráfico, redondeado)",52,EURm,P9M25,slide 7,Rounded to EURm in chart
+PRES-group-sales-Q1 2024,B,Group,Q1 2024,Ventas,419.4,EURm,P1Q24,slide 3,Q1/9M 2024 include Italy Jan-Feb
+PRES-group-ebitda-Q1 2024,B,Group,Q1 2024,EBITDA,109.8,EURm,P1Q24,slide 3,
+PRES-group-org-sales-Q1 2024,B,Group,Q1 2024,Variación ventas a divisa constante y perímetro comparable,1.4,%,P1Q24,slide 3,
+PRES-group-org-ebitda-Q1 2024,B,Group,Q1 2024,Variación EBITDA a divisa constante y perímetro comparable,-4.7,%,P1Q24,slide 3,
+PRES-group-sales-9M 2024,B,Group,9M 2024,Ventas,1216.4,EURm,P9M24,slide 3,Q1/9M 2024 include Italy Jan-Feb
+PRES-group-ebitda-9M 2024,B,Group,9M 2024,EBITDA,337.7,EURm,P9M24,slide 3,
+PRES-group-org-sales-9M 2024,B,Group,9M 2024,Variación ventas a divisa constante y perímetro comparable,0.9,%,P9M24,slide 3,
+PRES-group-org-ebitda-9M 2024,B,Group,9M 2024,Variación EBITDA a divisa constante y perímetro comparable,4.3,%,P9M24,slide 3,
+PRES-group-sales-Q1 2025,B,Group,Q1 2025,Ventas,372.5,EURm,P1Q25,slide 3,
+PRES-group-ebitda-Q1 2025,B,Group,Q1 2025,EBITDA,104.6,EURm,P1Q25,slide 3,
+PRES-group-org-sales-Q1 2025,B,Group,Q1 2025,Variación ventas a divisa constante y perímetro comparable,-6.6,%,P1Q25,slide 3,
+PRES-group-org-ebitda-Q1 2025,B,Group,Q1 2025,Variación EBITDA a divisa constante y perímetro comparable,1.4,%,P1Q25,slide 3,
+PRES-group-sales-9M 2025,B,Group,9M 2025,Ventas,1124.4,EURm,P9M25,slide 3,
+PRES-group-ebitda-9M 2025,B,Group,9M 2025,EBITDA,328.9,EURm,P9M25,slide 3,
+PRES-group-org-sales-9M 2025,B,Group,9M 2025,Variación ventas a divisa constante y perímetro comparable,-5.1,%,P9M25,slide 3,
+PRES-group-org-ebitda-9M 2025,B,Group,9M 2025,Variación EBITDA a divisa constante y perímetro comparable,0.5,%,P9M25,slide 3,
+FX-vid-GBP-Q1 2024,B-check,Group,Q1 2024,Tipo medio EUR/GBP usado por Vidrala,0.856,GBP per EUR,P1Q24,slide 7 footnote,
+FX-vid-BRL-Q1 2024,B-check,Group,Q1 2024,Tipo medio EUR/BRL usado por Vidrala,5.373,BRL per EUR,P1Q24,slide 7 footnote,
+FX-vid-GBP-9M 2024,B-check,Group,9M 2024,Tipo medio EUR/GBP usado por Vidrala,0.851,GBP per EUR,P9M24,slide 7 footnote,
+FX-vid-BRL-9M 2024,B-check,Group,9M 2024,Tipo medio EUR/BRL usado por Vidrala,5.671,BRL per EUR,P9M24,slide 7 footnote,
+FX-vid-GBP-Q1 2025,B-check,Group,Q1 2025,Tipo medio EUR/GBP usado por Vidrala,0.836,GBP per EUR,P1Q25,slide 7 footnote,
+FX-vid-BRL-Q1 2025,B-check,Group,Q1 2025,Tipo medio EUR/BRL usado por Vidrala,6.15,BRL per EUR,P1Q25,slide 7 footnote,
+FX-vid-GBP-9M 2025,B-check,Group,9M 2025,Tipo medio EUR/GBP usado por Vidrala,0.851,GBP per EUR,P9M25,slide 7 footnote,
+FX-vid-BRL-9M 2025,B-check,Group,9M 2025,Tipo medio EUR/BRL usado por Vidrala,6.303,BRL per EUR,P9M25,slide 7 footnote,
+CNMV-Vidrala_Europe-rev-H1 2024,A-calibration,Vidrala Europe,H1 2024,Ingresos ordinarios del segmento,399985,kEUR,H24,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-UK_Ireland-rev-H1 2024,A-calibration,UK & Ireland,H1 2024,Ingresos ordinarios del segmento,311691,kEUR,H24,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-Brazil-rev-H1 2024,A-calibration,Brazil,H1 2024,Ingresos ordinarios del segmento,102371,kEUR,H24,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-Italy-rev-H1 2024,A-calibration,Italy,H1 2024,Ingresos ordinarios del segmento,17016,kEUR,H24,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-group-rev-H1 2024,A-calibration,Group,H1 2024,Importe neto de la cifra de negocios consolidado,831063,kEUR,H24,Sección IV.11 casilla 2235 / PyG casilla 1205,
+CNMV-Vidrala_Europe-rev-H1 2025,A-calibration,Vidrala Europe,H1 2025,Ingresos ordinarios del segmento,383424,kEUR,H25,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-UK_Ireland-rev-H1 2025,A-calibration,UK & Ireland,H1 2025,Ingresos ordinarios del segmento,280703,kEUR,H25,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-Brazil-rev-H1 2025,A-calibration,Brazil,H1 2025,Ingresos ordinarios del segmento,87013,kEUR,H25,Sección IV.11 Información segmentada (casillas 2221-2224),
+CNMV-group-rev-H1 2025,A-calibration,Group,H1 2025,Importe neto de la cifra de negocios consolidado,751140,kEUR,H25,Sección IV.11 casilla 2235 / PyG casilla 1205,
+CNMV-Vidrala_Europe-rev-H1 2026,B-check,Vidrala Europe,H1 2026,Ingresos ordinarios del segmento,364389,kEUR,H26,Sección IV.11 Información segmentada (casillas 2221-2224),South America segment in H1 2026 includes Chile (Cristalerías Toro) -> perimeter change; Portugal plants hit by storm Kristin early 2026 (D25 p269)
+CNMV-UK_Ireland-rev-H1 2026,B-check,UK & Ireland,H1 2026,Ingresos ordinarios del segmento,249756,kEUR,H26,Sección IV.11 Información segmentada (casillas 2221-2224),South America segment in H1 2026 includes Chile (Cristalerías Toro) -> perimeter change; Portugal plants hit by storm Kristin early 2026 (D25 p269)
+CNMV-South_America_Brazil_Chile-rev-H1 2026,B-check,South America (Brazil + Chile),H1 2026,Ingresos ordinarios del segmento,140890,kEUR,H26,Sección IV.11 Información segmentada (casillas 2221-2224),South America segment in H1 2026 includes Chile (Cristalerías Toro) -> perimeter change; Portugal plants hit by storm Kristin early 2026 (D25 p269)
+CNMV-group-rev-H1 2026,B-check,Group,H1 2026,Importe neto de la cifra de negocios consolidado,755035,kEUR,H26,Sección IV.11 casilla 2235 / PyG casilla 1205,South America segment in H1 2026 includes Chile (Cristalerías Toro) -> perimeter change; Portugal plants hit by storm Kristin early 2026 (D25 p269)
+CNMV-group-rev-H1 2023,context,Group,H1 2023,Importe neto de la cifra de negocios consolidado,737408,kEUR,H24,casilla 1205 periodo anterior,"Old perimeter (incl. Italy, excl. Vidroporto)"
+CNMV-HC-H1 2026,context,Group,H1 2026,Plantilla media consolidada,5318,persons,H26,Sección IV.12 casilla 2295,
+CNMV-net-H1 2025-orig,B-check,Group,H1 2025,Resultado consolidado del periodo (informe 1S2025),107842,kEUR,H25,casilla 1288,"In the H1 2026 report the H1 2025 comparative is split as 141,311 continuing and -33,469 discontinued (casillas 1280/1285); the form does not explain the split"
+EV-Chile-EV,context,Chile,agreed 11/12/2025,Valor empresa Cristalerías Toro (aprox.),77,EURm,D25,p269 nota 30,Closing expected 'in the coming weeks'; outside the FY2024-FY2025 perimeter
+EV-Kristin,context,Vidrala Europe,early 2026,Impacto económico preliminar tormenta Kristin (rango bajo),10,EURm,D25,p269 nota 30,Preliminary estimate 10-15 EURm
