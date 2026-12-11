@@ -1,6 +1,6 @@
 # Group close, consolidation & financial analytics — a case built on Vidrala's published accounts
 
-**Status:** work in progress (Blocks A and B and the forecast complete; Excel model, PDF pack and final README in progress).
+**Status:** work in progress (Blocks A and B, forecast and Excel model complete; PDF pack and final README in progress).
 
 An end-to-end finance analytics case in two clearly separated blocks:
 
@@ -17,6 +17,7 @@ Requires Python 3.11+.
 pip install -r requirements.txt
 python run_all.py        # generates, consolidates, runs controls, reconciles, injects errors, exports to output/
 python -m pytest         # 47 tests: published-data integrity (28) + Block A (9) + Block B (6) + forecast (4)
+python -m src.excel.build_model   # rebuilds output/Group_Budget_Forecast_Model.xlsx (live formulas)
 ```
 
 ## Where to look
@@ -25,6 +26,7 @@ python -m pytest         # 47 tests: published-data integrity (28) + Block A (9)
 | `docs/block_a_close_and_consolidation.md` | Block A: what was built, close calendar, results, findings, revision log |
 | `docs/block_b_financial_analysis.md` | Block B: segments, FX vs constant currency, margin bridge, working capital, EBITDA → free cash flow |
 | `docs/forecast_h1_2026.md` | Driver-based H1 2026 forecast with scenarios, back-tested against actuals (2.5% error vs 8.8% for the naive benchmark) |
+| `output/Group_Budget_Forecast_Model.xlsx` | Excel model, 1,568 live formulas: budget 2025, budget vs actual with FX split, price-volume-mix, 6+6 reforecast, H1 2026 forecast; `Checks` sheet ties to published figures |
 | `output/block_a_reconciliation_to_published.csv` | Simulated vs published, with pre-set tolerances |
 | `output/block_a_error_injection.csv` | Deliberate errors and the controls that caught them |
 | `sql/model.sql` | Trial balance → translation → eliminations → consolidation, in SQL (DuckDB) |
