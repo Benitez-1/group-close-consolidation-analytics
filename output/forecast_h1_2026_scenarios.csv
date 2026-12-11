@@ -1,0 +1,9 @@
+segment,scenario,growth_lc,fx_rate,h1_2026_lc,h1_2026_eur
+Vidrala Europe,pessimistic,-0.0773,1.0,353803261.8026,353803261.8026
+Vidrala Europe,base,-0.0314,1.0,371387262.6952,371387262.6952
+Vidrala Europe,optimistic,0.0145,1.0,388971263.5878,388971263.5878
+Vidrala Europe,seasonal naive (benchmark),,,,383424000.0
+UK & Ireland,pessimistic,-0.1217,0.9162,207712237.5392,226703161.367
+UK & Ireland,base,-0.0501,0.8726,224628937.1306,257424864.9216
+UK & Ireland,optimistic,-0.0192,0.829,231949632.6511,279804616.1514
+UK & Ireland,seasonal naive (benchmark),,,,280703000.0

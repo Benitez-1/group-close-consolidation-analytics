@@ -13,6 +13,7 @@ import pandas as pd
 from src.block_a import config as C
 from src.block_a import generate, database, controls, reconcile, inject_errors
 from src.block_b import analysis as block_b
+from src.forecast import forecast_h1_2026 as fcst
 
 OUT = pathlib.Path(__file__).resolve().parent / "output"
 
@@ -66,6 +67,9 @@ def main():
     tables = block_b.run(OUT)
     fx = tables["block_b_fx_constant_currency.csv"].set_index("segment").loc["Group (continuing, excl. Italy)"]
     print(f"  constant-currency sales change {fx.constant_currency_change_pct:.2f}% (Vidrala: -5.4%), FX effect {fx.fx_effect_pct_of_2024:.2f}% (Vidrala: -1.4%)")
+    print("[Forecast] H1 2026 driver-based forecast and back-test ...")
+    bt = fcst.run(OUT)["forecast_backtest_h1_2026.csv"]
+    print(bt[["segment", "scenario", "forecast_eurm", "actual_eurm", "error_pct"]].round(1).to_string(index=False))
     print(f"Done in {time.time() - t0:.0f}s. Outputs in {OUT}")
 
 

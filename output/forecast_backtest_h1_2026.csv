@@ -1,0 +1,9 @@
+segment,scenario,forecast_eurm,actual_eurm,error_pct,error_from_growth_pp,error_from_fx_pp,assumed_growth_lc_pct,actual_growth_lc_pct,assumed_rate,actual_avg_rate,actual_within_scenario_range
+Vidrala Europe,pessimistic,353.8033,364.389,-2.9051,-2.9051,0.0,-7.7253,-4.9645,1.0,1.0,True
+Vidrala Europe,base,371.3873,364.389,1.9205,1.9205,0.0,-3.1393,-4.9645,1.0,1.0,True
+Vidrala Europe,optimistic,388.9713,364.389,6.7462,6.7462,0.0,1.4468,-4.9645,1.0,1.0,True
+Vidrala Europe,seasonal naive (benchmark),383.424,364.389,5.2238,,,,-4.9645,,1.0,True
+UK & Ireland,pessimistic,226.7032,249.756,-9.2301,-4.0986,-5.1315,-12.165,-8.4112,0.9162,0.8672,True
+UK & Ireland,base,257.4249,249.756,3.0705,3.7119,-0.6413,-5.0115,-8.4112,0.8726,0.8672,True
+UK & Ireland,optimistic,279.8046,249.756,12.0312,7.0919,4.9393,-1.9158,-8.4112,0.829,0.8672,True
+UK & Ireland,seasonal naive (benchmark),280.703,249.756,12.3909,,,,-8.4112,,0.8672,True

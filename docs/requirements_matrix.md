@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|---|
 | 1 | Monthly management reporting (P&L, KPIs, reports for management) | O1 O2 O3 O5 O6 O8 O9 O10 O12 O13 (10) | 1 | Monthly close pack PDF: one-page executive summary, P&L, KPIs, entity view | A + B | v1.0 | pending |
 | 2 | Variance analysis vs budget / forecast / prior year | O1 O2 O3 O5 O6 O8 O11 O13 (8) | 1 | Actual vs budget vs PY; top-3 variances with cause and action (A). Published YoY split into FX effect vs constant currency (B) | A + B | v1.0 | partial — Block B done (`docs/block_b_financial_analysis.md` §2–3, reproduces Vidrala's −5.4% / −1.4%); budget vs actual pending (Excel) |
-| 3 | Budget and forecast preparation | O1 O2 O3 O10 O11 O12 O13 (7) | 1 | Annual budget + one reforecast (v1.0); three scenarios (v1.1) | A | v1.0 / v1.1 | pending |
+| 3 | Budget and forecast preparation | O1 O2 O3 O10 O11 O12 O13 (7) | 1 | Annual budget + one reforecast (v1.0); three scenarios (v1.1) | A | v1.0 / v1.1 | partial — 3-scenario driver-based forecast back-tested vs actuals done (`docs/forecast_h1_2026.md`); budget pending (Excel) |
 | 4 | Advanced Excel / Google Sheets | O1 O2 O3 O4 O8 O10 O11 (7) | 1 | Excel workbook with live formulas: budget, reforecast, variance bridge | A | **v1.0 (moved up from v1.1)** | pending |
 | 5 | Monthly close support | O1 O2 O5 O10 O12 (5) | 1 | Close calendar (day by day), checklist, materiality thresholds, trial balance tests, cut-off test | A | v1.0 | **done** — `docs/block_a_close_and_consolidation.md` §3, controls C01–C09, `output/block_a_materiality.csv` |
 | 6 | Process improvement / automation of reporting | O1 O2 O8 O9 O11 (5) | 1 | End-to-end pipeline run with one command; automated controls | A | v1.0 | **done** — `python run_all.py`; 34 automated tests |
