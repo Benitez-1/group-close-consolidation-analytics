@@ -2,6 +2,8 @@
 
 Block A (simulated): generate journal -> DuckDB model -> translation & consolidation (SQL)
                      -> close controls -> reconciliation to published figures -> error injection -> exports
+Block B (published): segment performance, FX vs constant currency, margin bridge, working capital,
+                     EBITDA-to-free-cash-flow bridge, capital intensity and leverage
 """
 import pathlib
 import time
@@ -10,6 +12,7 @@ import pandas as pd
 
 from src.block_a import config as C
 from src.block_a import generate, database, controls, reconcile, inject_errors
+from src.block_b import analysis as block_b
 
 OUT = pathlib.Path(__file__).resolve().parent / "output"
 
@@ -59,6 +62,10 @@ def main():
         df.to_csv(OUT / name, index=False)
     con.execute(f"COPY fact_journal TO '{(OUT / 'block_a_journal.parquet').as_posix()}' (FORMAT PARQUET)")
     con.close()
+    print("[Block B] Financial analysis on published figures ...")
+    tables = block_b.run(OUT)
+    fx = tables["block_b_fx_constant_currency.csv"].set_index("segment").loc["Group (continuing, excl. Italy)"]
+    print(f"  constant-currency sales change {fx.constant_currency_change_pct:.2f}% (Vidrala: -5.4%), FX effect {fx.fx_effect_pct_of_2024:.2f}% (Vidrala: -1.4%)")
     print(f"Done in {time.time() - t0:.0f}s. Outputs in {OUT}")
 
 

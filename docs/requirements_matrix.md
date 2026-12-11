@@ -12,17 +12,17 @@
 | # | Requirement | Offers (n/13) | Box | Planned evidence | Block | Release | Status |
 |---|---|---|---|---|---|---|---|
 | 1 | Monthly management reporting (P&L, KPIs, reports for management) | O1 O2 O3 O5 O6 O8 O9 O10 O12 O13 (10) | 1 | Monthly close pack PDF: one-page executive summary, P&L, KPIs, entity view | A + B | v1.0 | pending |
-| 2 | Variance analysis vs budget / forecast / prior year | O1 O2 O3 O5 O6 O8 O11 O13 (8) | 1 | Actual vs budget vs PY; top-3 variances with cause and action (A). Published YoY split into FX effect vs constant currency (B) | A + B | v1.0 | pending |
+| 2 | Variance analysis vs budget / forecast / prior year | O1 O2 O3 O5 O6 O8 O11 O13 (8) | 1 | Actual vs budget vs PY; top-3 variances with cause and action (A). Published YoY split into FX effect vs constant currency (B) | A + B | v1.0 | partial — Block B done (`docs/block_b_financial_analysis.md` §2–3, reproduces Vidrala's −5.4% / −1.4%); budget vs actual pending (Excel) |
 | 3 | Budget and forecast preparation | O1 O2 O3 O10 O11 O12 O13 (7) | 1 | Annual budget + one reforecast (v1.0); three scenarios (v1.1) | A | v1.0 / v1.1 | pending |
 | 4 | Advanced Excel / Google Sheets | O1 O2 O3 O4 O8 O10 O11 (7) | 1 | Excel workbook with live formulas: budget, reforecast, variance bridge | A | **v1.0 (moved up from v1.1)** | pending |
 | 5 | Monthly close support | O1 O2 O5 O10 O12 (5) | 1 | Close calendar (day by day), checklist, materiality thresholds, trial balance tests, cut-off test | A | v1.0 | **done** — `docs/block_a_close_and_consolidation.md` §3, controls C01–C09, `output/block_a_materiality.csv` |
 | 6 | Process improvement / automation of reporting | O1 O2 O8 O9 O11 (5) | 1 | End-to-end pipeline run with one command; automated controls | A | v1.0 | **done** — `python run_all.py`; 34 automated tests |
 | 7 | Multi-entity consolidation | O2 O6 O9 O10 (4) | 1 | FX translation (average / closing rate), intragroup eliminations, translation differences in equity, tests | A | v1.0 | **done** — `sql/model.sql`; C09 recomputes CTA independently |
 | 8 | Reconciliations | O5 O7 O12 (3) | 1 | Intercompany reconciliation; reconciliation to published figures; injected-error table | A | v1.0 | **done** — C04, C06; `output/block_a_reconciliation_to_published.csv`; `output/block_a_error_injection.csv` |
-| 9 | Profitability / margin analysis | O6 O8 O13 (3) | 1 | Contribution margin by product family (A, simulated); margin by segment (B, published) | A + B | v1.0 | pending |
+| 9 | Profitability / margin analysis | O6 O8 O13 (3) | 1 | Contribution margin by product family (A, simulated); margin by segment (B, published) | A + B | v1.0 | partial — segment margins and margin bridge done (Block B §1, §3); product families pending |
 | 10 | Power BI | O3 O8 O10 (3) | 1 (v1.1) / 2 now | Power BI report on the star schema (v1.1). Until then: KPI dashboards built at Sinérgica | A | v1.1 | pending |
 | 11 | Financial modelling | O1 O6 (2) | 1 | Same Excel workbook as #4 (traceable formulas, documented assumptions) | A | v1.0 | pending |
-| 12 | IFRS / statutory accounts / audit support | O9 O10 (2) | 1 (partial) | Block B built from audited IFRS consolidated accounts; chart of accounts mapped IFRS ↔ PGC | A + B | v1.0 | partial — PGC↔IFRS mapping done (`src/block_a/coa.py`); Block B pending |
+| 12 | IFRS / statutory accounts / audit support | O9 O10 (2) | 1 (partial) | Block B built from audited IFRS consolidated accounts; chart of accounts mapped IFRS ↔ PGC | A + B | v1.0 | **done** — PGC↔IFRS mapping (`src/block_a/coa.py`); Block B built on audited IFRS accounts, APM reconciliations (EBITDA, net debt, FCF) |
 | 13 | Hands-on use of AI tools | O1 (1) | 1 | README section "How AI was used and how the output was verified" | — | v1.0 | pending |
 | 14 | Degree in Business / Economics / Finance | O1 O2 O3 O5 O6 O8 O9 O10 O11 (9) | 2 | ADE, Universidad de Málaga (2026) | CV | — | covered |
 | 15 | English | O1 O2 O3 O4 O8 O9 O10 O11 (8) | 2 | All deliverables in English (written); spoken level shown in CV / interview | CV | — | covered |

@@ -273,6 +273,29 @@ add("CNMV-net-H1 2025-orig", "B-check", "Group", "H1 2025", "Resultado consolida
 add("EV-Chile-EV", "context", "Chile", "agreed 11/12/2025", "Valor empresa Cristalerías Toro (aprox.)", 77, "EURm", "D25", "p269 nota 30", "Closing expected 'in the coming weeks'; outside the FY2024-FY2025 perimeter")
 add("EV-Kristin", "context", "Vidrala Europe", "early 2026", "Impacto económico preliminar tormenta Kristin (rango bajo)", 10, "EURm", "D25", "p269 nota 30", "Preliminary estimate 10-15 EURm")
 
+# ---------- Added for Block B (Dec-2026): sales/EBITDA bridge, full cash-flow statement, FCF reconciliation ----------
+for m, v, loc in [("Ventas 2024 proforma (perímetro comparable)", 1571.3, "p274 gráfico"), ("Puente ventas: cambio de perímetro", -1.1, "p274 gráfico"),
+                  ("Puente ventas: variación orgánica", -5.4, "p274 gráfico"), ("Puente ventas: efecto divisa", -1.4, "p274 gráfico"),
+                  ("EBITDA 2024 proforma (perímetro comparable)", 449.4, "p275 gráfico"), ("Puente EBITDA: cambio de perímetro", -1.0, "p275 gráfico"),
+                  ("Puente EBITDA: variación orgánica", -0.1, "p275 gráfico"), ("Puente EBITDA: efecto divisa", -1.8, "p275 gráfico")]:
+    add(f"BRIDGE-{slug(m)}", "B", "Group", "FY2025 vs FY2024", m, v, "EURm" if "proforma" in m else "%", "D25", loc)
+cf_more = {
+ "Pérdidas (reversiones) deterioro deudores (CF)": (-1228, 1182), "Pérdidas (reversiones) deterioro existencias (CF)": (1280, 3052),
+ "Diferencias de cambio (CF)": (0, 2245), "Variaciones de provisiones (CF)": (3829, 20024), "Imputación de subvenciones (CF)": (-3453, -266),
+ "Ingresos financieros (CF ajuste)": (-9864, -14267), "Gastos financieros (CF ajuste)": (31001, 40306),
+ "Adquisición de sociedades puesta en equivalencia": (0, -6000), "Flujos por pérdida de control de dependientes": (0, 230000),
+ "Otros efectos enajenación": (0, 11668), "Efectivo neto actividades de inversión": (-188503, 66868),
+ "Cobros deudas con entidades de crédito": (2626, 229495), "Cobros otras deudas": (219500, 0),
+ "Pagos deudas con entidades de crédito": (-125259, -201931), "Pagos otras deudas": (-227266, -233300),
+ "Efectivo neto actividades de financiación": (-183526, -410796),
+}
+for k, (a, b) in cf_more.items():
+    add(f"CF-{slug(k)}-2025", "B", "Group", "FY2025", k, a, "kEUR", "D25", "p198 Estado de flujos de efectivo consolidado")
+    add(f"CF-{slug(k)}-2024", "B", "Group", "FY2024", k, b, "kEUR", "D25", "p198 Estado de flujos de efectivo consolidado")
+for m, v in [("FCF rec: diferencia de deuda neta", 138657), ("FCF rec: dividendos pagados", 51833), ("FCF rec: prima asistencia JGA", 1491),
+             ("FCF rec: efecto divisa sobre la deuda", 2447), ("FCF rec: compra acciones propias", 1294), ("FCF rec: diferencia impacto NIIF 16", 4397)]:
+    add(f"FCFREC-{slug(m)}-2025", "B", "Group", "FY2025", m, v, "kEUR", "D25", "p293 Anexo II")
+
 out = pathlib.Path(__file__).with_name("anchor_figures.csv")
 with open(out, "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)

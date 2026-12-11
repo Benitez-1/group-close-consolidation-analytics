@@ -1,0 +1,13 @@
+step,source,eurm,pct_of_ebitda_apm
+"EBITDA (APM, excl. restructuring)",D25 p293,441.0,100.0
+Restructuring costs (UK),D25 p218 / p265,-13.7,-3.1
+EBITDA (statutory),subtotal,427.4,96.9
+Other non-cash items and reconciling differences,"residual to the cash-flow statement (provisions, impairment reversals, grants, finance income classified differently)",6.2,1.4
+Change in working capital,D25 p198,0.8,0.2
+Income tax paid,D25 p198,-40.8,-9.2
+Operating cash flow before interest,subtotal,393.6,89.2
+Capex (PP&E + intangibles),D25 p198,-188.5,-42.7
+Free cash flow before interest (unlevered),subtotal,205.1,46.5
+Net interest paid,D25 p198,-13.3,-3.0
+Free cash flow after interest (cash-flow-statement build),result,191.8,43.5
+Free cash flow as defined by Vidrala,D25 p293: change in net debt + dividends + buybacks + FX on debt + IFRS 16 change,200.1,45.4

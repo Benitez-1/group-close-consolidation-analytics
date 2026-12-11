@@ -126,3 +126,32 @@ def test_cash_rollforward():
 def test_inventory_note_ties_to_balance_sheet():
     for d in ["31/12/2023", "31/12/2024", "31/12/2025"]:
         assert v("Existencias brutas", d) + v("Corrección valorativa existencias", d) == v("Existencias", d)
+
+
+def test_cash_flow_statement_adds_up():
+    for fy in ["FY2024", "FY2025"]:
+        inv = sum(v(m, fy) for m in ["Pagos por adquisición de inmovilizado material", "Pagos por adquisición de activos intangibles",
+                                     "Adquisición de sociedades puesta en equivalencia", "Flujos por pérdida de control de dependientes",
+                                     "Otros efectos enajenación"])
+        assert inv == v("Efectivo neto actividades de inversión", fy)
+        fin = sum(v(m, fy) for m in ["Cobros deudas con entidades de crédito", "Cobros otras deudas", "Pagos por rescate de acciones propias",
+                                     "Pagos deudas con entidades de crédito", "Pagos otras deudas", "Dividendos pagados"])
+        assert fin == v("Efectivo neto actividades de financiación", fy)
+        assert v("Efectivo neto actividades de explotación", fy) + inv + fin == v("Aumento neto de efectivo", fy)
+
+
+def test_vidrala_fcf_reconciliation_2025():
+    parts = ["FCF rec: diferencia de deuda neta", "FCF rec: dividendos pagados", "FCF rec: prima asistencia JGA",
+             "FCF rec: efecto divisa sobre la deuda", "FCF rec: compra acciones propias", "FCF rec: diferencia impacto NIIF 16"]
+    assert sum(v(m, "FY2025") for m in parts) == v("Free cash flow (definición Vidrala)", "FY2025")
+    # Vidrala's "difference in net debt" is measured INCLUDING lease liabilities (IFRS 16); the change in the
+    # lease liability is then added back as a separate line ("Diferencia impacto NIIF 16")
+    nd = lambda d: v("Pasivos financieros no corrientes", d) + v("Pasivos financieros corrientes", d) - v("Efectivo y equivalentes", d)
+    assert nd("31/12/2024") - nd("31/12/2025") == v("FCF rec: diferencia de deuda neta", "FY2025")
+
+
+def test_sales_bridge_2025():
+    base = v("Ventas 2024 proforma (perímetro comparable)", "FY2025 vs FY2024")
+    assert base == pytest.approx(v("Ventas", "FY2024") / 1000 - 17.0, abs=0.1)  # 2024 less Italy (17.0m)
+    implied = base * (1 + (v("Puente ventas: variación orgánica", "FY2025 vs FY2024") + v("Puente ventas: efecto divisa", "FY2025 vs FY2024")) / 100)
+    assert implied == pytest.approx(v("Ventas", "FY2025") / 1000, rel=0.002)
